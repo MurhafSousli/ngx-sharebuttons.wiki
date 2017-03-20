@@ -7,6 +7,7 @@
 <p align="center"><img src="https://camo.githubusercontent.com/27616547b01ca8d5695bb33ebe5c889e9fe681cb/68747470733a2f2f63646e2e7261776769742e636f6d2f4d7572686166536f75736c692f6e67322d7368617265627574746f6e732f6d61737465722f6173736574732f627574746f6e732e706e67" data-canonical-src="https://cdn.rawgit.com/MurhafSousli/ng2-sharebuttons/master/assets/logo.svg" style="max-width:100%;"></a>
   </p>
 
+Simple, lightweight, customizable share buttons with counts | [live demo](https://murhafsousli.github.io/ng2-sharebuttons/) | [vertical demo](https://murhafsousli.github.io/memory/) | [popup demo](https://murhafsousli.github.io/8puzzle/)
 
 **Supported services:**
 
@@ -138,19 +139,6 @@ export class SomeComponent {
 }
 ```
 
-## Integration:
-
-Convert any button to a share button using the share directive `[shareButton]="buttonName"`
-```html
-<div class="material-sharebuttons">
-  <button md-button [shareButton]="'facebook'"><i class="fa fa-facebook"></i></button>
-  <button md-raised-button [shareButton]="'twitter'"><i class="fa fa-twitter"></i></button>
-  <button md-icon-button [shareButton]="'linkedin'"><i class="fa fa-linkedin"></i></button>
-  <button md-fab [shareButton]="'pinterest'"><i class="fa fa-pinterest-p"></i></button>
- </div>
- ```
-
-
 ---
 
 ### `<share-buttons>` share buttons component:
@@ -184,50 +172,6 @@ Convert any button to a share button using the share directive `[shareButton]="b
    - `(count)`: Output all buttons' counts
    - `(popUpClosed)`: Output when pop up window is closed
  
-
-
-### `[shareButton]` share directive for single button:
-
-  - `[sbUrl]`: If URL is not valid or not presented, it will use `window.location.href`
-
-  **Meta tags alternates:**
-
-  - `[sbTitle]` 
-  - `[sbDescription]`
-  - `[sbImage]`
-  - `[sbTags]`: Adds hashtags to the twitter and tumblr
-
-  **Button template:**
-  
-  - `[shareButton]`: Pass sharebutton name as string e.g. `facebook`
-
-  **Button options**
-  - `[sbShowCount]`: Enable share count on the button, default: false
-  - `(sbCount)`: Output share count of the button
-  - `(sbPopUpClosed)`: Output when pop up window is closed
-      
-
-## Misc
-
-Use the service `ShareButtonsService` to set global variables like:
-
- - Site twitter account
- - The popup share window's dimension.
-
-```javascript
-import {ShareButtonsService} from "ng2-sharebuttons";
-.
-.
-  constructor(sbService:ShareButtonsService){
-
-    //Add `Via @yourTwitterAccount` to tweet button. 
-    sbService.twitterAccount = "yourTwitterAccount";
-
-    //Set the height and width of the popup share window.
-    sbService.height = 600; //default: 400
-    sbService.width = 800;  //default: 500
-  }
-```
 
 ## Issues
 
