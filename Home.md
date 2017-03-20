@@ -31,9 +31,9 @@ map: {
 
 Here is a working [plunker](https://plnkr.co/edit/c9A6xzGQ8iSuKo3NMYLz), based on angular-quickstart.
 
-## First step:
+## Add ShareButtons module
 
-Import **ShareButtonsModule** in your module
+Import **ShareButtonsModule** in your root module
 
 ```ts
 import {ShareButtonsModule} from "ng2-sharebuttons";
