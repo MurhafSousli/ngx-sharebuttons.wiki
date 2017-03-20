@@ -1,32 +1,17 @@
 
-**Options:**
+<a name="issues"/>
+## Issues
 
-   - `[url]` If URL is invalid or not presented, it will use your page title 
+If you identify any errors in this component, or have an idea for an improvement, please open an [issue](https://github.com/MurhafSousli/ng2-sharebuttons/issues). I am excited to see what the community thinks of this project, and I would love your input!
 
-  **Share links (by default it uses meta tags from head):**
+## Author
 
-   - `[title]` Add title text (NOT for pinterest)
-   - `[description]` Add description text (NOT for twitter/reddit)
-   - `[image]` Add Image (only for facebook/pinterest/linkedreddit)
-   - `[tags]` Add hashtags (only for twitter and tumblr)
+ **Murhaf Sousli**
 
-   
-  **Buttons templates:**
-    Pass a custom button template to replace the default icons, Switch off a button by passing false
-   - `[facebook]` 
-   - `[twitter]`
-   - `[linkedIn]`
-   - `[tumblr]`
-   - `[google]`
-   - `[pinterest]`
-   - `[stumbleUpOn]`
-   - `[reddit]`
+ - [github/murhafsousli](https://github.com/MurhafSousli)
+ - [twitter/murhafsousli](https://twitter.com/MurhafSousli)
 
-  **Options:**
+<a name="license"/>
+## License
 
-   - `[showCount]` Enable counts on share buttons, default: false
-   - `[defaultStyle]` Use default style is applied to the buttons, default: true
-   - `[buttonClass]` Add custom classes to all buttons
-   - `(count)` Output all buttons' counts
-   - `(popUpClosed)` Output when pop up window is closed
- 
+[![npm](https://img.shields.io/npm/l/express.svg?maxAge=2592000)](/LICENSE)
