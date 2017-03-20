@@ -1,5 +1,3 @@
-### Share directive
-
 Convert any button to a share button using this directive, it is very useful for integration with Material/Bootstrap or your existing button style.
 
 **Usage:**
