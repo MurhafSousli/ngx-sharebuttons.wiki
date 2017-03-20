@@ -1,6 +1,6 @@
 #### [Home](https://github.com/MurhafSousli/ng2-sharebuttons/wiki)
 #### [Share Buttons Component](https://github.com/MurhafSousli/ng2-sharebuttons/wiki/Share-Buttons-Component)
-#### [Customization](https://github.com/MurhafSousli/ng2-sharebuttons/wiki/Share-Buttons-Customization)
+#### [Customization](https://github.com/MurhafSousli/ng2-sharebuttons/wiki/Share-Buttons-Styling)
 #### [Share Button Directive](https://github.com/MurhafSousli/ng2-sharebuttons/wiki/Share-Button-Directive)
 #### [Share Counters](https://github.com/MurhafSousli/ng2-sharebuttons/wiki/Share-Counters)
 #### [Misc](https://github.com/MurhafSousli/ng2-sharebuttons/wiki/Misc)
