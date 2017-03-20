@@ -38,6 +38,9 @@ Convert any button to a share button using this directive, it is very useful for
   - `[shareButton]`: Pass sharebutton name as string e.g. `facebook`
 
   **Button options**
+
+  > Share counters do NOT work for **Twiiter**, **WhatsApp** and **StumbleUpOn**
+
   - `[sbShowCount]`: Enable share count on the button, default: false
   - `(sbCount)`: Output share count of the button
   - `(sbPopUpClosed)`: Output when pop up window is closed
