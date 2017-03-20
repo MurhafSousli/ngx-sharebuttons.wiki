@@ -31,7 +31,7 @@ map: {
 
 Here is a working [plunker](https://plnkr.co/edit/c9A6xzGQ8iSuKo3NMYLz), based on angular-quickstart.
 
-## Basic usage:
+## First step:
 
 Import **ShareButtonsModule** in your module
 
@@ -43,10 +43,3 @@ import {ShareButtonsModule} from "ng2-sharebuttons";
   ]
 })
 ```
-
-## Author
-
- **Murhaf Sousli**
-
- - [github/murhafsousli](https://github.com/MurhafSousli)
- - [twitter/murhafsousli](https://twitter.com/MurhafSousli)
