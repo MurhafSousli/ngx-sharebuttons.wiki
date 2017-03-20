@@ -31,41 +31,6 @@ export class SomeComponent {
  }
 ```
 
-## Customization:
-
-Customization is very easy, disable the default style with `[defaultStyle]="false"` and override the following classes with your css. 
-
-```scss
-share-buttons{
-    //ShareButtons Element
-    .sb-buttons {
-      //ShareButtons Container
-      share-button{
-        //ShareButton Element
-        button{
-          .sb-template{
-            //ShareButton Template
-          }
-          .sb-count{
-            //ShareButton Count
-          }
-        }
-      }
-    }
- }
-```
-To change buttons orders, use the css rule `order`
-```scss
-.facebook{
-  order: 6;
-}
-.twitter{
-  order: 1;
-}
-.whatsapp{
-  order: 2;
-}
-```
 To add a custom button template, create it with as string variable then pass it to the desired input, e.g. give facebook a custom template `[facebook]="facebookTemp"`.
 
 To exclude a button, pass false to the button input. e.g. `[reddit]="false"`
@@ -96,3 +61,35 @@ export class SomeComponent {
   tumblrTemp = "<img src='../assets/img/custom/tumblr.svg'>";
 }
 ```
+
+**Options:**
+
+   - `[url]` If URL is invalid or not presented, it will use your page title 
+
+  **Share links (by default it uses meta tags from head):**
+
+   - `[title]` Add title text (NOT for pinterest)
+   - `[description]` Add description text (NOT for twitter/reddit)
+   - `[image]` Add Image (only for facebook/pinterest/linkedreddit)
+   - `[tags]` Add hashtags (only for twitter and tumblr)
+
+   
+  **Buttons templates:**
+    Pass a custom button template to replace the default icons, Switch off a button by passing false
+   - `[facebook]` 
+   - `[twitter]`
+   - `[linkedIn]`
+   - `[tumblr]`
+   - `[google]`
+   - `[pinterest]`
+   - `[stumbleUpOn]`
+   - `[reddit]`
+
+  **Options:**
+
+   - `[showCount]` Enable counts on share buttons, default: false
+   - `[defaultStyle]` Use default style is applied to the buttons, default: true
+   - `[buttonClass]` Add custom classes to all buttons
+   - `(count)` Output all buttons' counts
+   - `(popUpClosed)` Output when pop up window is closed
+ 
