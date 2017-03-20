@@ -16,37 +16,6 @@ Alternatively you can set them directly from the component, however some share s
 <share-buttons [url]="linkToShare" [title]="title" [description]="description" [image]="image"></share-buttons>
 ```
 
-To add a custom button template, create it with as string variable then pass it to the desired input, e.g. give facebook a custom template `[facebook]="facebookTemp"`.
-
-To exclude a button, pass false to the button input. e.g. `[reddit]="false"`
-
-```html
-<share-buttons
-   [shareTitle]="shareTitle"
-   [defaultStyle]="false"
-
-   [facebook]="fbTemp"
-   [twitter]="twitterTemp"
-   [pinterest]="pintTemp"
-   [linkedIn]="inTemp"
-   [google]="googleTemp"
-   [tumblr]="tumblrTemp"
-
-   [reddit]="false"
-   [stumbleUpOn]="false"
-></share-buttons>
-```
-```javascript
-export class SomeComponent {
-  fbTemp = "<img src='../assets/img/custom/facebook.svg'>";
-  twitterTemp = "<img src='../assets/img/custom/twitter.svg'>";
-  pintTemp = "<img src='../assets/img/custom/pinterest.svg'>";
-  inTemp = "<img src='../assets/img/custom/linkedin.svg'>";
-  googleTemp = "<img src='../assets/img/custom/google-plus.svg'>";
-  tumblrTemp = "<img src='../assets/img/custom/tumblr.svg'>";
-}
-```
-
 **Options:**
 
    - `[url]` If URL is invalid or not presented, it will use your page title 
