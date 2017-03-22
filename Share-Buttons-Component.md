@@ -10,7 +10,7 @@ The default usage comes with icons from [fontawesome](http://fontawesome.io/), m
 
 It's recommended to use the [open graph meta tags](http://ogp.me/) to set the title, description and image for all share buttons.
 
-Alternatively you can set them directly from the component, however some share services doesn't recognize them in share URL (like google+)
+Alternatively you can set them directly from the component as link parameters, however some share services do not accept link parameters (like google+)
 
 ```html
 <share-buttons [url]="linkToShare" [title]="title" [description]="description" [image]="image"></share-buttons>
@@ -18,7 +18,7 @@ Alternatively you can set them directly from the component, however some share s
 
 **Options:**
 
-   - `[url]` If URL is invalid or not presented, it will use your page title 
+   - `[url]` If URL is invalid or not presented, it will use the current url
 
   **Share links (by default it uses meta tags from head):**
 
