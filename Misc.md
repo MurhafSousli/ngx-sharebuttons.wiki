@@ -1,5 +1,5 @@
  - You can add `Via @yourTwitterAccount` to any tweet button you have on your application.
- - The popup share window's dimension.
+ - Set popup share window's dimension.
 
 **Usage:**
 
