@@ -1,4 +1,6 @@
-Customization is very easy, disable the default style with `[defaultStyle]="false"` and override the following classes with your css.
+### Styling share buttons
+
+Disable the default style with `[defaultStyle]="false"` then use the following classes to override share buttons style
 
 ```css
 share-buttons{
@@ -19,20 +21,28 @@ share-buttons{
     }
  }
 ```
-To change buttons orders, use the css rule `order`
+
+### Change buttons order
+
+Override `order` in the global style
+
 ```css
-.facebook{
-  order: 6;
-}
-.twitter{
-  order: 1;
-}
-.whatsapp{
-  order: 2;
+.sb-buttons{
+   .facebook{
+     order: 6;
+   }
+   .twitter{
+     order: 1;
+   }
+   .whatsapp{
+     order: 2;
+   }
 }
 ```
 
-To add a custom button template, create a variable that holds the template as string and then pass it to the proper input, e.g. give facebook a custom template `[facebook]="facebookTemp"`.
+### Custom button template
+
+Pass you button template as a variable to the proper input, e.g. give facebook a custom template `[facebook]="facebookTemp"`.
 
 To exclude a button, pass false to the button input. e.g. `[reddit]="false"`
 
