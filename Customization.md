@@ -1,6 +1,6 @@
 Customization is very easy, disable the default style with `[defaultStyle]="false"` and override the following classes with your css.
 
-```scss
+```css
 share-buttons{
     //ShareButtons Element
     .sb-buttons {
@@ -20,7 +20,7 @@ share-buttons{
  }
 ```
 To change buttons orders, use the css rule `order`
-```scss
+```css
 .facebook{
   order: 6;
 }
