@@ -2,17 +2,17 @@ Customization is very easy, disable the default style with `[defaultStyle]="fals
 
 ```css
 share-buttons{
-    //ShareButtons Element
+    /** ShareButtons Element */
     .sb-buttons {
-      //ShareButtons Container
-      share-button{
-        //ShareButton Element
+      /** ShareButtons Container */
+      .sb-button {
+        /** ShareButton Element */
         button{
           .sb-template{
-            //ShareButton Template
+            /** ShareButton Template */
           }
           .sb-count{
-            //ShareButton Count
+            /** ShareButton Count */
           }
         }
       }
