@@ -1,4 +1,4 @@
-#### [Getting started](https://github.com/MurhafSousli/ng2-sharebuttons/wiki/Getting-Started)
+#### [Getting started](https://github.com/MurhafSousli/ng2-sharebuttons/wiki)
 #### [Share Buttons Component](https://github.com/MurhafSousli/ng2-sharebuttons/wiki/Share-Buttons-Component)
 #### [Customization & Styles](https://github.com/MurhafSousli/ng2-sharebuttons/wiki/Customization-&-Styles)
 #### [Share Button Directive](https://github.com/MurhafSousli/ng2-sharebuttons/wiki/Share-Button-Directive)
