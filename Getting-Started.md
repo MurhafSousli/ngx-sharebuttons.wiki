@@ -25,9 +25,9 @@ map: {
 
 Here is a working [plunker](https://plnkr.co/edit/BpV3UElDgdp0S9NPFRRO?p=preview), based on angular-quickstart.
 
-## Add ShareButtons module
+## Add share buttons module
 
-Import **ShareButtonsModule** in your root module
+Import **ShareButtonsModule** in the root module
 
 ```ts
 import {ShareButtonsModule} from "ng2-sharebuttons";
@@ -41,7 +41,7 @@ import {ShareButtonsModule} from "ng2-sharebuttons";
 })
 ```
 
-## Add share buttons component in the template
+## Add share buttons
 
  - For all/some share buttons use:
 ```
