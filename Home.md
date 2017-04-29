@@ -29,7 +29,7 @@ map: {
 }
 ```
 
-Here is a working [plunker](https://plnkr.co/edit/c9A6xzGQ8iSuKo3NMYLz), based on angular-quickstart.
+Here is a working [plunker](https://plnkr.co/edit/BpV3UElDgdp0S9NPFRRO?p=preview), based on angular-quickstart.
 
 ## Add ShareButtons module
 
@@ -39,7 +39,10 @@ Import **ShareButtonsModule** in your root module
 import {ShareButtonsModule} from "ng2-sharebuttons";
 @NgModule({
   imports: [
-    ShareButtonsModule.forRoot()
+   //...
+   HttpModule, 
+   ShareButtonsModule.forRoot(),
+  // ...
   ]
 })
 ```
