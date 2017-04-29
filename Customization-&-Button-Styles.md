@@ -3,18 +3,18 @@
 Disable the default style with `[defaultStyle]="false"` then use the following classes to override share buttons style
 
 ```css
-share-buttons{
+share-buttons {
     /** ShareButtons Element */
     .sb-buttons {
-      /** ShareButtons Container */
+      /** share buttons' container */
       .sb-button {
-        /** ShareButton Element */
-        button{
-          .sb-template{
-            /** ShareButton Template */
+        /** button's container */
+        button {
+          .sb-template {
+            /** icon's container */
           }
-          .sb-count{
-            /** ShareButton Count */
+          .sb-count {
+            /** share count */
           }
         }
       }
@@ -27,24 +27,24 @@ share-buttons{
 Override `order` in the global style
 
 ```css
-.sb-buttons{
-   .facebook{
+.sb-buttons {
+   .facebook {
      order: 6;
    }
-   .twitter{
+   .twitter {
      order: 1;
    }
-   .whatsapp{
+   .whatsapp {
      order: 2;
    }
 }
 ```
 
-### Custom button template
+### Custom button template (icon)
 
-Pass you button template as a variable to the proper input, e.g. give facebook a custom template `[facebook]="facebookTemp"`.
+To add a custom button template, Use the input of the social media service you want, e.g. give facebook a custom template `[facebook]="fbTemp"`.
 
-To exclude a button, pass false to the button input. e.g. `[reddit]="false"`
+To exclude a button, set it to false. e.g. `[reddit]="false"`
 
 ```html
 <share-buttons
