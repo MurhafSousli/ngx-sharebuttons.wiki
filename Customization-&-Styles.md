@@ -40,7 +40,7 @@ Override `order` in the global style
 }
 ```
 
-**NOTE: Add your custom css in the global style not in the component stylesheet **
+** NOTE: Add your custom css in the global style not in the component stylesheet **
 
 ### Custom button template (icon)
 
