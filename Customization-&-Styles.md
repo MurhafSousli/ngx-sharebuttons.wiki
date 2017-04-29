@@ -40,6 +40,8 @@ Override `order` in the global style
 }
 ```
 
+**NOTE: Add your custom css in the global style not in the component stylesheet **
+
 ### Custom button template (icon)
 
 To add a custom button template, Use the input of the social media service you want, e.g. give facebook a custom template `[facebook]="fbTemp"`.
