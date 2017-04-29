@@ -1,7 +1,3 @@
-<p align="center">
-  <img height="300px" width="300px" src="https://camo.githubusercontent.com/f951a173154106d0f9488caa7cbd4407c7a4a41d/68747470733a2f2f63646e2e7261776769742e636f6d2f4d7572686166536f75736c692f6e67322d7368617265627574746f6e732f6d61737465722f6173736574732f6c6f676f2e737667" data-canonical-src="https://cdn.rawgit.com/MurhafSousli/ng2-sharebuttons/master/assets/logo.svg" style="max-width:100%;">
-  </p>
-
 <h1 align="center">Angular Share Buttons</h1>
 
 <p align="center"><img src="https://camo.githubusercontent.com/27616547b01ca8d5695bb33ebe5c889e9fe681cb/68747470733a2f2f63646e2e7261776769742e636f6d2f4d7572686166536f75736c692f6e67322d7368617265627574746f6e732f6d61737465722f6173736574732f627574746f6e732e706e67" data-canonical-src="https://cdn.rawgit.com/MurhafSousli/ng2-sharebuttons/master/assets/logo.svg" style="max-width:100%;"></a>
@@ -46,3 +42,22 @@ import {ShareButtonsModule} from "ng2-sharebuttons";
   ]
 })
 ```
+
+## Add share buttons component in the template
+
+ - For all/some share buttons use:
+```
+<share-buttons></share-buttons>
+```
+
+ - For a single share button use:
+```
+<share-button button="facebook"></share-button>
+```
+Check [share buttons component doc](https://github.com/MurhafSousli/ng2-sharebuttons/wiki/Share-Buttons-Component)
+
+ - or you can convert any element to share button (useful if you are using a css framework like bootstrap or material)
+```
+<button md-raised-button shareButton="twitter"><i class="fa fa-twitter"></i></button>
+```
+Check [share button directive doc](https://github.com/MurhafSousli/ng2-sharebuttons/wiki/Share-Button-Directive)
