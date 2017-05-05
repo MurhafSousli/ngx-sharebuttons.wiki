@@ -4,7 +4,7 @@
 **Usage:**
 
 ```javascript
-import {ShareButtonsService} from 'ng2-sharebuttons';
+import {ShareButtonsService} from 'ngx-sharebuttons';
 .
 .
   constructor(sbService:ShareButtonsService){
