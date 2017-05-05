@@ -39,7 +39,7 @@ Here is a working [plunker](https://plnkr.co/edit/BpV3UElDgdp0S9NPFRRO?p=preview
 Import **ShareButtonsModule** in the root module
 
 ```ts
-import {ShareButtonsModule} from "ngx-sharebuttons";
+import {ShareButtonsModule} from 'ngx-sharebuttons';
 @NgModule({
   imports: [
    //...
