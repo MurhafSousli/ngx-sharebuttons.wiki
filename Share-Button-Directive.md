@@ -3,17 +3,17 @@ Convert any button to a share button using this directive, it is very useful for
 **Usage:**
 
 ```ts
-<button [shareButton]="'facebook'"><i class="fa fa-facebook"></i></button>
+<button shareButton="facebook"><i class="fa fa-facebook"></i></button>
 ```
 
 ```ts
-<button [shareButton]="'twitter'" [sbUrl]="'https://example.com'" [sbTags]="'angular awesomeness'">
+<button shareButton="twitter" [sbUrl]="'https://example.com'" [sbTags]="'angular awesomeness'">
   Tweet
 </button>
 ```
 
 ```ts
-<button [shareButton]="'pinterest'" [sbImage]="image" [sbDescription]="description">
+<button shareButton="pinterest" [sbImage]="image" [sbDescription]="description">
     Pin it!
 </button>
 ```
