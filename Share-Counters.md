@@ -13,3 +13,5 @@ To display share counters on buttons, enable the input `[count]="true"`
    <i class="fa fa-facebook"></i> {{ fbCount | nFormatter }}
 </button>
 ```
+
+  > **Twitter**, **WhatsApp** and **StumbleUpOn** do NOT provide share counts
