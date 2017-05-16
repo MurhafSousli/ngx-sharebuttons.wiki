@@ -8,9 +8,9 @@ Add share buttons for your favorite share services
 
 The default usage comes with icons from [fontawesome](http://fontawesome.io/), make sure you import it in your app.
 
-It's recommended to use the [open graph meta tags](http://ogp.me/) to set the title, description and image for all share buttons.
+It's recommended to use the [og meta tags](http://ogp.me/) to set the title, description and image for all share buttons.
 
-Alternatively you can set them directly from the component as link parameters, however some share services do not accept link parameters (like google+)
+Alternatively you can set them directly using the inputs as link parameters, *Check inputs [compatibility](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Compatibility) with each social network.*
 
 ```html
 <share-buttons [url]="linkToShare" [title]="title" [description]="description" [image]="image"></share-buttons>
@@ -26,8 +26,6 @@ Alternatively you can set them directly from the component as link parameters, h
    - `[description]` Add description text
    - `[image]` Add Image
    - `[tags]` Add hashtags
-
-*Check input [compatibility](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Compatibility) with each social network.*
    
   **Buttons templates:**
     Pass a custom button template to replace the default icons, Switch off a button by passing false
