@@ -1,6 +1,7 @@
 - [Getting Started](https://github.com/MurhafSousli/ngx-sharebuttons/wiki)
 - [Add Share Buttons](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Buttons-Component)
 - [Customization & Styles](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Customization-&-Styles)
-- [Integration](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Directive)
+- [Convert a button to a share button](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Directive)
 - [Share Counters](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Counters)
+- [Compatibility](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Compatibility)
 - [Misc](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Misc)
