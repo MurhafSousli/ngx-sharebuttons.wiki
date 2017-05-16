@@ -23,10 +23,11 @@ Alternatively you can set them directly from the component as link parameters, h
   **Share links (by default it uses meta tags from head):**
 
    - `[title]` Add title text (NOT for pinterest)
-   - `[description]` Add description text (NOT for twitter/reddit)
-   - `[image]` Add Image (only for facebook/pinterest/linkedreddit)
-   - `[tags]` Add hashtags (only for twitter and tumblr)
+   - `[description]` Add description text
+   - `[image]` Add Image
+   - `[tags]` Add hashtags
 
+Check input [compatibility](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Compatibility) with each social network.
    
   **Buttons templates:**
     Pass a custom button template to replace the default icons, Switch off a button by passing false
