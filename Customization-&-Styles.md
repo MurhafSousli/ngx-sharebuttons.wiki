@@ -40,7 +40,7 @@ Override `order` in the global style
 }
 ```
 
-*NOTE: Add your custom css in the global style not in the component stylesheet*
+ > Add your custom css in the global style not in the component stylesheet*
 
 ### Custom button template (icon)
 
@@ -73,3 +73,4 @@ export class SomeComponent {
   tumblrTemp = "<img src='../assets/img/custom/tumblr.svg'>";
 }
 ```
+If you don't like to have such variables in your code, I recommend you to use the [share directive](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Directive) instead where you can define the buttons/images in the template and convert them to sharing buttons
