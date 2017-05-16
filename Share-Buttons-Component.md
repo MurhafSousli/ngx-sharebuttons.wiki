@@ -27,7 +27,7 @@ Alternatively you can set them directly from the component as link parameters, h
    - `[image]` Add Image
    - `[tags]` Add hashtags
 
-Check input [compatibility](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Compatibility) with each social network.
+*Check input [compatibility](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Compatibility) with each social network.*
    
   **Buttons templates:**
     Pass a custom button template to replace the default icons, Switch off a button by passing false
