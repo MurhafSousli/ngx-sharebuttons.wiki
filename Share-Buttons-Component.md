@@ -22,7 +22,7 @@ Alternatively you can set them directly from the component as link parameters, h
 
   **Share links (by default it uses meta tags from head):**
 
-   - `[title]` Add title text (NOT for pinterest)
+   - `[title]` Add title text
    - `[description]` Add description text
    - `[image]` Add Image
    - `[tags]` Add hashtags
