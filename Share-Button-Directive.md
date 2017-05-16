@@ -23,13 +23,13 @@ Convert any button to a share button using this directive, it is very useful for
   - `[sbUrl]`: If URL is not valid or not presented, it will use your page title (`window.location.href`)
 
   **Meta tags alternates:**
-
-  > **Google+** and **StumbleUpOn** do NOT accept any parameters, use OG meta tags instead
  
-  - `[sbTitle]` Add title text (NOT for pinterest)
-  - `[sbDescription]`: Add description text (NOT for twitter/reddit)
-  - `[sbImage]` Add Image (only for facebook/pinterest/linkedreddit)
-  - `[sbTags]`: Add hashtags (only for twitter and tumblr)
+  - `[sbTitle]` Add title text
+  - `[sbDescription]`: Add description text
+  - `[sbImage]` Add Image
+  - `[sbTags]`: Add hashtags
+
+*Check input [compatibility](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Compatibility) with each social network.*
 
   **Button template:**
   
