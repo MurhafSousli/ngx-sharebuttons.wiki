@@ -21,6 +21,7 @@ share-buttons {
     }
  }
 ```
+Here is a [modified plunkr](https://plnkr.co/edit/cpCn6mFpY60Eh4leRYsY?p=preview) 
 
 ### Change buttons order
 
