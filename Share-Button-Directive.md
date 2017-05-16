@@ -37,7 +37,7 @@ Convert any button to a share button using this directive, it is very useful for
 
   **Button options**
 
-  > Share counters do NOT work for **Twitter**, **WhatsApp** and **StumbleUpOn**
+  > **Twitter**, **WhatsApp** and **StumbleUpOn** do NOT provide share counts
 
   - `[sbShowCount]`: Enable share count on the button, default: false
   - `(sbCount)`: Output share count of the button
