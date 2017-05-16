@@ -18,4 +18,4 @@ import {ShareButtonsService} from 'ngx-sharebuttons';
   }
 ```
 
-Please note that some share services resizes the popup window automatically like `fb` and `pinterest`
+ > Some social networks resizes the popup window automatically like `fb` and `pinterest`
