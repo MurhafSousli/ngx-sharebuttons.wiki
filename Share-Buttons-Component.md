@@ -20,7 +20,7 @@ Alternatively you can set them directly using the inputs as URL parameters, *Che
 
    - `[url]` If URL is invalid or not presented, it will use the current url
 
-  **Inputs to override the meta tags:**
+  **Meta tags alternates:**
 
    - `[title]` Add title text
    - `[description]` Add description text
