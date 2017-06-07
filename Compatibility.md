@@ -5,15 +5,15 @@ Inputs compatibility with the social networks:
 
 |              |   URL    |    Title   |  Description  |     Image   |   Tags   |
 |   :---:      |  :---:   |    :---:   |     :---:     |     :---:   |   :---:  |
-|   facebook   |        |           |             |            |        |
-|   twitter    |        |           |             |            |        |
-|   google+    |        |           |             |            |        |
-|   linkedin   |        |           |             |            |        |
-|  pinterest   |        |           |             |            |        |
-|   tumblr     |        |           |             |            |        |
-|   whatsapp   |        |           |             |            |        |
-|    reddit    |        |           |             |            |        |
-| stumbleupon  |        |           |             |            |        |
+|   facebook   |    ✔    |     ✔      |       ✔      |      ✔      |    ✖    |
+|   twitter    |    ✔    |     ✔      |       ✖      |      ✖      |    ✔    |
+|   google+    |    ✔    |     ✖      |       ✖      |      ✖      |    ✖    |
+|   linkedin   |    ✔    |     ✔      |       ✔      |      ✖      |    ✖    |
+|  pinterest   |    ✔    |     ✖      |       ✔      |      ✔      |    ✖    |
+|   tumblr     |    ✔    |     ✖      |       ✔      |      ✖      |    ✔    |
+|   whatsapp   |    ✔    |     ✔      |       ✔      |      ✖      |    ✖    |
+|    reddit    |    ✔    |     ✔      |       ✖      |      ✖      |    ✖    |
+| stumbleupon  |    ✔    |     ✖      |       ✖      |      ✖      |    ✖    |
 
 The incompatible inputs means either the social network do not have such input or it does not support URL parameters
 
