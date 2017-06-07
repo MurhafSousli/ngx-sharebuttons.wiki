@@ -1,4 +1,7 @@
-Here is the inputs compatibility with the social networks:
+By default all social networks use the **meta tags** to get your app info.
+luckily the following inputs can set/override these info through the share URL as URL parameters
+
+Inputs compatibility with the social networks:
 
 |              |   URL    |    Title   |  Description  |     Image   |   Tags   |
 |   :---:      |  :---:   |    :---:   |     :---:     |     :---:   |   :---:  |
@@ -12,11 +15,11 @@ Here is the inputs compatibility with the social networks:
 |    reddit    |    ✔    |     ✔      |       ✖      |      ✖      |    ✖    |
 | stumbleupon  |    ✔    |     ✖      |       ✖      |      ✖      |    ✖    |
 
-The incompatible inputs means either the social network do not have such input or it does not accept it as a link parameter but it looks for them in the meta tags in the head of your app.
+The incompatible inputs means either the social network do not have such input or it does not support URL parameters
 
-In this case you need to make your app SEO friendly and this is done by setting the meta tags in document head.
+In this case (any case) you should make your app SEO friendly and this is done by setting the meta tags in document head.
 
-**Note:** the social networks reads only the static html of your URL (no javascript execution). it means that changing the meta tags using javascript or an angular module like *ngx-meta, ng2-meta, Angular Meta Service ...etc* will not effect without using a server side rendering like **Universal**
+**Note:** the social networks reads only the static html of your URL (no javascript execution). it means that changing the meta tags using javascript or an angular module like *ngx-meta, ng2-meta, Angular Meta Service ...etc* will not effect without using a server side rendering such as **Universal**
 
 *An example of how would the meta tags look like in your app head*
 ```html
@@ -28,3 +31,7 @@ In this case you need to make your app SEO friendly and this is done by setting 
 <meta property="og:url" content="https://murhafsousli.github.io/ngx-sharebuttons/">
 <meta property="og:image" content="https://murhafsousli.github.io/ngx-sharebuttons/assets/img/cover.png">
 ```
+
+*An example of Pinterest share URL that sets/overrides `url`, `description` and `image`*
+
+`https://in.pinterest.com/pin/create/button/?url=https://murhafsousli.github.io/ngx-sharebuttons?description=Simple, lightweight, customizable share buttons&media=https://raw.githubusercontent.com/MurhafSousli/ngx-sharebuttons/master/demo/src/assets/img/pinExample.jpg`
