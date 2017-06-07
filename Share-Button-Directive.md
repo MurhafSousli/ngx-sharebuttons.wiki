@@ -24,10 +24,10 @@ Convert any button to a share button using this directive, it is very useful for
 
   **Meta tags alternates:**
  
-  - `[sbTitle]` Add title text
-  - `[sbDescription]`: Add description text
-  - `[sbImage]` Add Image
-  - `[sbTags]`: Add hashtags
+  - `[sbTitle]` Set title text
+  - `[sbDescription]`: Set description text
+  - `[sbImage]` Set Image
+  - `[sbTags]`: Set hashtags
 
 *Check input [compatibility](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Compatibility) with each social network.*
 
