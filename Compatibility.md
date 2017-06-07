@@ -5,19 +5,19 @@ Inputs compatibility with the social networks:
 
 |              |   URL    |    Title   |  Description  |     Image   |   Tags   |
 |   :---:      |  :---:   |    :---:   |     :---:     |     :---:   |   :---:  |
-|   facebook   |    ✔    |     ✔      |       ✔      |      ✔      |    ✖    |
-|   twitter    |    ✔    |     ✔      |       ✖      |      ✖      |    ✔    |
-|   google+    |    ✔    |     ✖      |       ✖      |      ✖      |    ✖    |
-|   linkedin   |    ✔    |     ✔      |       ✔      |      ✖      |    ✖    |
-|  pinterest   |    ✔    |     ✖      |       ✔      |      ✔      |    ✖    |
-|   tumblr     |    ✔    |     ✖      |       ✔      |      ✖      |    ✔    |
-|   whatsapp   |    ✔    |     ✔      |       ✔      |      ✖      |    ✖    |
-|    reddit    |    ✔    |     ✔      |       ✖      |      ✖      |    ✖    |
-| stumbleupon  |    ✔    |     ✖      |       ✖      |      ✖      |    ✖    |
+|   facebook   |        |           |             |            |        |
+|   twitter    |        |           |             |            |        |
+|   google+    |        |           |             |            |        |
+|   linkedin   |        |           |             |            |        |
+|  pinterest   |        |           |             |            |        |
+|   tumblr     |        |           |             |            |        |
+|   whatsapp   |        |           |             |            |        |
+|    reddit    |        |           |             |            |        |
+| stumbleupon  |        |           |             |            |        |
 
 The incompatible inputs means either the social network do not have such input or it does not support URL parameters
 
-In this case (any case) you should make your app SEO friendly and this is done by setting the meta tags in document head.
+In any case you should make your app SEO friendly and this is done by setting the meta tags in document head.
 
 **Note:** the social networks reads only the static html of your URL (no javascript execution). it means that changing the meta tags using javascript or an angular module like *ngx-meta, ng2-meta, Angular Meta Service ...etc* will not effect without using a server side rendering such as **Universal**
 
@@ -35,3 +35,5 @@ In this case (any case) you should make your app SEO friendly and this is done b
 *An example of Pinterest share URL that sets/overrides `url`, `description` and `image`*
 
 `https://in.pinterest.com/pin/create/button/?url=https://murhafsousli.github.io/ngx-sharebuttons?description=Simple, lightweight, customizable share buttons&media=https://raw.githubusercontent.com/MurhafSousli/ngx-sharebuttons/master/demo/src/assets/img/pinExample.jpg`
+
+> Try the link in your browser, hopefully this will give you a better idea of how the plugin works.
