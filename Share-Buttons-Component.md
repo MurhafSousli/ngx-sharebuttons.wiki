@@ -22,10 +22,10 @@ Alternatively you can set them directly using the inputs as URL parameters, *Che
 
   **Meta tags alternates:**
 
-   - `[title]` Add title text
-   - `[description]` Add description text
-   - `[image]` Add Image
-   - `[tags]` Add hashtags
+   - `[title]` Set title text
+   - `[description]` Set description text
+   - `[image]` Set Image
+   - `[tags]` Set hashtags
    
   **Buttons templates:**
     Pass a custom button template to replace the default icons, Switch off a button by passing false
