@@ -13,8 +13,8 @@ import {ShareButtonsService} from 'ngx-sharebuttons';
     sbService.twitterAccount = "yourTwitterAccount";
 
     //Set the height and width of the popup share window.
-    sbService.height = 600; //default: 400
-    sbService.width = 800;  //default: 500
+    sbService.windowheight = 600; //default: 400
+    sbService.windowWidth = 800;  //default: 500
   }
 ```
 
