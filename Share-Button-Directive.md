@@ -1,45 +1,91 @@
-Convert any button to a share button using this directive, it is very useful for integration with Material/Bootstrap or your existing button style.
+# Share button directive
 
-**Usage:**
+Convert any element to a share button using `[shareButton]` directive.
 
-```ts
-<button shareButton="facebook"><i class="fa fa-facebook"></i></button>
+### Installation
+
+**NPM**
+
+```bash
+$ npm i -S @ngx-share/core
+$ npm i -S @fortawesome/{free-solid-svg-icons,free-brands-svg-icons}
 ```
 
+**YARN**
+
+```bash
+$ yarn add @ngx-share/core
+$ yarn add @fortawesome/{free-solid-svg-icons,free-brands-svg-icons}
+```
+
+### Usage
+
+Import `ShareModule` in your module
+
 ```ts
-<button shareButton="twitter" [sbUrl]="'https://example.com'" [sbTags]="'angular awesomeness'">
-  Tweet
+import { ShareModule } from '@ngx-share/core';
+
+@NgModule({
+  imports: [
+    HttpClientModule,      // (Required) for share counts
+    HttpClientJsonpModule, // (Optional) for Tumblr counts
+    ShareModule.forRoot()
+  ]
+})
+```
+
+The most basic usage to create a share button is `shareButton={{buttonName}}` on a button
+
+```html
+<button shareButton="facebook">Share</button>
+<button shareButton="twitter">Tweet</button>
+<button shareButton="pinterest">Pin</button>
+```
+
+To use the default icons and colors, Inject **ShareButtons** service in your component then access the properties from the template
+
+Component:
+
+```ts
+import { ShareButtons } from '@ngx-share/core';
+
+@Component({
+  // ...
+})
+export class MyComponent {
+  constructor(public share: ShareButtons) {
+  }
+}
+```
+
+Template:
+
+```html
+<!--Set color and icon-->
+<button shareButton="twitter" [style.backgroundColor]="share.prop.twitter.color">
+  <fa-icon [icon]="share.prop.twitter.icon" size="lg"></fa-icon>
+</button>
+
+<!--Material example-->
+<button md-icon-button shareButton="telegram" [style.color]="share.prop.telegram.color">
+  <fa-icon [icon]="share.prop.telegram.icon" size="lg"></fa-icon>
 </button>
 ```
 
-```ts
-<button shareButton="pinterest" [sbImage]="image" [sbDescription]="description">
-    Pin it!
-</button>
-```
+Check [ShareButton Directive Demo](https://murhafsousli.github.io/ngx-sharebuttons/#/share-button-directive).
 
-**Options:**
+### Available Inputs / Outputs
 
-  - `[sbUrl]`: If URL is not valid or not presented, it will use your page title (`window.location.href`)
-
-  **Meta tags alternates:**
- 
-  - `[sbTitle]` Set title text
-  - `[sbDescription]`: Set description text
-  - `[sbImage]` Set Image
-  - `[sbTags]`: Set hashtags
-
-*Check input [compatibility](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Compatibility) with each social network.*
-
-  **Button template:**
-  
-  - `[shareButton]`: Pass sharebutton name as string e.g. `facebook`
-
-  **Button options**
-
-  > **Twitter**, **WhatsApp** and **StumbleUpOn** do NOT provide share counts
-
-  - `[sbShowCount]`: Enable share count on the button, default: false
-  - `(sbCount)`: Output share count of the button
-  - `(sbPopUpClosed)`: Output when pop up window is closed
-      
+| Name            | Default value | Description                                                     |
+| --------------- | ------------- | --------------------------------------------------------------- |
+| [shareButton]   | null          | Button name, e.g. 'facebook', 'twitter' ...etc.                 |
+| [url]           | current URL   | Sharing link.                                                   |
+| [title]         | null          | Override title meta tag for LinkedIn, Reddit and Email.         |
+| [description]   | null          | Override description meta tag for LinkedIn, WhatsApp, Messenger, Telegram, Pinterest and Email|
+| [image]         | null          | Override image meta tag for Pinterest only.                     |
+| [tags]          | null          | Override tags for Tumblr and Twitter.                           |
+| [autoSetMeta]   | true          | Auto set meta tags inputs from the SEO meta tags.               |
+| [getCount]      | false         | Gets and emits share counts.                                    |
+| (opened)        | button name   | Stream that emits when share window has opened.                 |
+| (closed)        | button name   | Stream that emits when share dialog has closed.                 |
+| (count)         | share count   | Stream that emits share count of the share URL.                 |
