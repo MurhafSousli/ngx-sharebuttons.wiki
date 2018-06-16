@@ -10,13 +10,13 @@ Convert any element to a share button using `[shareButton]` directive.
 **NPM**
 
 ```bash
-$ npm i -S @ngx-share/core
+npm i -S @ngx-share/core
 ```
 
 **YARN**
 
 ```bash
-$ yarn add @ngx-share/core
+yarn add @ngx-share/core
 ```
 
 ### Usage
