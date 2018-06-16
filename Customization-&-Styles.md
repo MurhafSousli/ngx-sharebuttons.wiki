@@ -1,77 +1,36 @@
-### Styling share buttons
 
-Disable the default style with `[defaultStyle]="false"` then use the following classes to override share buttons style
+## Styling guide
 
-```css
-share-buttons {
-    /** ShareButtons Element */
-    .sb-buttons {
-      /** share buttons' container */
-      .sb-button {
-        /** button's container */
-        button {
-          .sb-template {
-            /** icon's container */
-          }
-          .sb-count {
-            /** share count */
-          }
-        }
-      }
+There are several classes that help you to create your custom styles
+
+```scss
+.sb-moon-theme {
+  &.sb-group {
+    /** ... share buttons container */
+  }
+  .sb-wrapper { /** ... share button wrapper */
+    background-color: var(--button-color);
+
+    .sb-inner { /** ... inner wrapper */
+      .sb-content { /** ... content wrapper */
+        .sb-icon { /** ... icon wrapper */ }
+        .sb-text { /** ... text wrapper */ }
+       }
+      .sb-count { /** ... count wrapper */ }
     }
- }
-```
-Here is a [modified plunkr](https://plnkr.co/edit/cpCn6mFpY60Eh4leRYsY?p=preview) 
 
-### Change buttons order
-
-Override `order` in the global style
-
-```css
-.sb-buttons {
-   .facebook {
-     order: 6;
-   }
-   .twitter {
-     order: 1;
-   }
-   .whatsapp {
-     order: 2;
-   }
+    // For conditional styles
+    &.sb-show-icon.sb-show-text.sb-show-count {
+      /** ... Apply when icon, text and count are shown */
+      .sb-icon { /** ... icon wrapper */ }
+      .sb-text { /** ... text wrapper */ }
+    }
+  }
 }
 ```
 
- > Add your custom css in the global style not in the component stylesheet*
-
-### Custom button template (icon)
-
-To add a custom button template, Use the input of the social media service you want, e.g. give facebook a custom template `[facebook]="fbTemp"`.
-
-To exclude a button, set it to false. e.g. `[reddit]="false"`
+If you use `.sb-moon-theme` then the theme name will become `moon`:
 
 ```html
-<share-buttons
-   [defaultStyle]="false"
-
-   [facebook]="fbTemp"
-   [twitter]="twitterTemp"
-   [pinterest]="pintTemp"
-   [linkedIn]="inTemp"
-   [google]="googleTemp"
-   [tumblr]="tumblrTemp"
-
-   [reddit]="false"
-   [stumbleUpOn]="false"
-></share-buttons>
+<share-buttons theme="moon"></share-buttons>
 ```
-```javascript
-export class SomeComponent {
-  fbTemp = "<img src='../assets/img/custom/facebook.svg'>";
-  twitterTemp = "<img src='../assets/img/custom/twitter.svg'>";
-  pintTemp = "<img src='../assets/img/custom/pinterest.svg'>";
-  inTemp = "<img src='../assets/img/custom/linkedin.svg'>";
-  googleTemp = "<img src='../assets/img/custom/google-plus.svg'>";
-  tumblrTemp = "<img src='../assets/img/custom/tumblr.svg'>";
-}
-```
-If you don't like to have such variables in your code, I recommend you to use the [share directive](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Directive) instead where you can define the buttons/images in the template and convert them to sharing buttons
