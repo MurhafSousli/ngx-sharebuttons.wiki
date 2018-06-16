@@ -1,4 +1,6 @@
 - [Getting Started](https://github.com/MurhafSousli/ngx-sharebuttons/wiki)
+- [Share Button Directive](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Buttons-Directive)
+- [Share Button Component](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Component)
 - [Share Buttons Component](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Buttons-Component)
 - [Customization & Styles](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Customization-&-Styles)
 - [Integration: *Convert anything to a share button*](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Directive)
