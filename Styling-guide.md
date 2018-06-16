@@ -1,6 +1,3 @@
-
-## Styling guide
-
 There are several classes that help you to create your custom styles
 
 ```scss
