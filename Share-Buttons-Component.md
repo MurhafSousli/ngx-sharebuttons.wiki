@@ -1,48 +1,75 @@
-Add share buttons for your favorite share services
 
-**Basic usage:**
+## Share buttons component
 
-```html
-<share-buttons [url]="linkToShare"></share-buttons>
+Use `<share-buttons>` to add a collection of share buttons.
+
+### Installation
+
+**NPM**
+
+```bash
+$ npm i -S @ngx-share/{core,button,buttons}
+$ npm i -S @fortawesome/{fontawesome-svg-core,angular-fontawesome,free-solid-svg-icons,free-brands-svg-icons}
 ```
 
-The default usage comes with icons from [fontawesome](http://fontawesome.io/), make sure you import it in your app.
+**YARN**
 
-It's recommended to use the [meta tags](http://ogp.me/) to set the title, description and image for all share buttons.
-
-Alternatively you can set them directly using the inputs as URL parameters, *Check inputs [compatibility](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Compatibility) with each social network.*
-
-```html
-<share-buttons [url]="linkToShare" [title]="title" [description]="description" [image]="image"></share-buttons>
+```bash
+$ yarn add @ngx-share/{core,button,buttons}
+$ yarn add @fortawesome/{fontawesome-svg-core,angular-fontawesome,free-solid-svg-icons,free-brands-svg-icons}
 ```
 
-**Options:**
+### Usage
 
-   - `[url]` If URL is invalid or not presented, it will use the current url
+Import `ShareButtonsModule` in your module
 
-  **Meta tags alternates:**
+```ts
+import { ShareButtonsModule } from '@ngx-share/buttons';
 
-   - `[title]` Set title text
-   - `[description]` Set description text
-   - `[image]` Set Image
-   - `[tags]` Set hashtags
-   
-  **Buttons templates:**
-    Pass a custom button template to replace the default icons, Switch off a button by passing false
-   - `[facebook]` 
-   - `[twitter]`
-   - `[linkedIn]`
-   - `[tumblr]`
-   - `[google]`
-   - `[pinterest]`
-   - `[stumbleUpOn]`
-   - `[reddit]`
+@NgModule({
+  imports: [
+    HttpClientModule,      // (Required) for share counts
+    HttpClientJsonpModule, // (Optional) for Tumblr counts
+    ShareButtonsModule.forRoot()
+  ]
+})
+```
 
-  **Options:**
+Import icons, core styles and theme from the global style `src/styles.scss`
 
-   - `[showCount]` Enable counts on share buttons, default: false
-   - `[defaultStyle]` Use default style is applied to the buttons, default: true
-   - `[buttonClass]` Add custom classes to all buttons
-   - `(count)` Output all buttons' counts
-   - `(popUpClosed)` Output when pop up window is closed
- 
+```css
+@import '~@ngx-share/button/styles/share-buttons';
+@import '~@ngx-share/button/styles/themes/default/default-theme';
+```
+
+_Check [all themes](https://murhafsousli.github.io/ngx-sharebuttons/#/themes)_
+
+Now you can use the component in your template
+
+```html
+<share-buttons></share-buttons>
+```
+
+Check [ShareButtons Component Demo](https://murhafsousli.github.io/ngx-sharebuttons/#/share-buttons-component)
+
+### Available Inputs / Outputs
+
+| Name           | Default value | Description                                                     |
+| -------------- | ------------- | --------------------------------------------------------------- |
+| [include]      | [ ]           | Include certain buttons. Button's order will be as you type it. |
+| [exclude]      | [ ]           | Exclude certain buttons.                                        |
+| [show]         | null          | Number of buttons to show, if defined 'more' button will appear.|
+| [theme]        | null          | Set button theme.                                               |
+| [size]         | 0             | Button size, e.g. -4, 2.5, 1...etc.                             |
+| [url]          | current URL   | Sharing link.                                                   |
+| [title]        | null          | Override title meta tag for LinkedIn, Reddit and Email.         |
+| [description]  | null          | Override description meta tag for LinkedIn, WhatsApp, Messenger, Telegram, Pinterest and Email|
+| [image]        | null          | Override image meta tag for Pinterest only.                     |
+| [tags]         | null          | Override tags for Tumblr and Twitter.                           |
+| [autoSetMeta]  | true          | Initializes meta tags inputs from the SEO meta tags.            |
+| [showIcon]     | true          | Show button icon.                                               |
+| [showText]     | false         | Show button text.                                               |
+| [showCount]    | false         | Show share count.                                               |
+| (opened)       | button name   | Stream that emits when share dialog has opened.                 |
+| (closed)       | button name   | Stream that emits when share dialog has closed.                 |
+| (count)        | share count   | Stream that emits the share count of the URL.                   |
