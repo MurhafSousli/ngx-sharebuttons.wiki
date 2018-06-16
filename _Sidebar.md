@@ -4,5 +4,5 @@
 - [Share Buttons Component](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Buttons-Component)
 - [Styling Guide](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Styling-Guide)
 - [Share Counters](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Counters)
-- [Compatibility](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Compatibility)
+- [Native Apps Compatibility](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Native-Apps-Compatibility)
 - [Misc](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Misc)
