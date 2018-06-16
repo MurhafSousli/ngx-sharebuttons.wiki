@@ -55,3 +55,33 @@ The option `autoSetMeta` reads the SEO meta tags from the document head, if any 
 ```
 
  > Set `autoSetMeta` to **false**, if the share buttons url does not point to the current url, e.g. displaying a list of articles each one with share buttons.
+
+
+
+## Button Configuration
+
+You can change the buttons meta data such as button icon and text
+
+```ts
+import { ShareButtonsModule } from '@ngx-share/buttons';
+import { faFacebookSquare, faTwitterSquare } from '@fortawesome/free-brands-svg-icons';
+
+const customProp = {
+  facebook: {
+    icon: 'fab fa-facebook-official',
+    text: faFacebookSquare
+  },
+  twitter: {
+    icon: faTwitterSquare,
+    text: 'Tweet'
+  },
+  // and so on...
+};
+
+@NgModule({
+  imports: [
+    ShareButtonsModule.forRoot({ prop: customProp })
+  ]
+})
+```
+
