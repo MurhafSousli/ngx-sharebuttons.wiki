@@ -9,14 +9,12 @@ Convert any element to a share button using `[shareButton]` directive.
 
 ```bash
 $ npm i -S @ngx-share/core
-$ npm i -S @fortawesome/{free-solid-svg-icons,free-brands-svg-icons}
 ```
 
 **YARN**
 
 ```bash
 $ yarn add @ngx-share/core
-$ yarn add @fortawesome/{free-solid-svg-icons,free-brands-svg-icons}
 ```
 
 ### Usage
@@ -29,7 +27,7 @@ import { ShareModule } from '@ngx-share/core';
 @NgModule({
   imports: [
     HttpClientModule,      // (Required) for share counts
-    HttpClientJsonpModule, // (Optional) for Tumblr counts
+    HttpClientJsonpModule, // (Optional) Add if you want Tumblr share counts
     ShareModule.forRoot()
   ]
 })
