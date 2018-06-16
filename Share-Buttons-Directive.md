@@ -1,5 +1,7 @@
 
-## Share button directive
+<p align="center">
+  <p align="center"><img src="https://user-images.githubusercontent.com/8130692/41494837-af708ce4-7122-11e8-8167-4c75d413707b.png" alt="Capture" border="0"></p>
+</p>
 
 Convert any element to a share button using `[shareButton]` directive.
 
