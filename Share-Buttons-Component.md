@@ -1,5 +1,6 @@
-
-## Share buttons component
+<p align="center">
+  <p align="center"><img src="https://user-images.githubusercontent.com/8130692/41494635-94339010-711e-11e8-8fde-985213b1370a.png" alt="Capture" border="0"></p>
+</p>
 
 Use `<share-buttons>` to add a collection of share buttons.
 
