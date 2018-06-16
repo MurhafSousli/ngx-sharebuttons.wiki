@@ -60,7 +60,7 @@ The option `autoSetMeta` reads the SEO meta tags from the document head, if any 
 
 ## Button Configuration
 
-You can change the buttons meta data such as button icon and text
+You can change the buttons properties such as button icon and text
 
 ```ts
 import { ShareButtonsModule } from '@ngx-share/buttons';
@@ -68,11 +68,11 @@ import { faFacebookSquare, faTwitterSquare } from '@fortawesome/free-brands-svg-
 
 const customProp = {
   facebook: {
-    icon: 'fab fa-facebook-official',
-    text: faFacebookSquare
+    icon: ['fab', 'fa-facebook-official'],
+    text: 'Share'
   },
   twitter: {
-    icon: faTwitterSquare,
+    icon: ['fab', 'fa-twitter-square'],
     text: 'Tweet'
   },
   // and so on...
