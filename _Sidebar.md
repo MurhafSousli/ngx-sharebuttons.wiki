@@ -2,7 +2,7 @@
 - [Share Button Directive](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Buttons-Directive)
 - [Share Button Component](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Component)
 - [Share Buttons Component](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Buttons-Component)
+- [Icons Guide](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Icons-Guide)
 - [Styling Guide](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Styling-Guide)
 - [Share Counters](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Counters)
 - [Native Apps Compatibility](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Native-Apps-Compatibility)
-- [Misc](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Misc)
