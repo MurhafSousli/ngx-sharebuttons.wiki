@@ -1,70 +1,56 @@
-<p ><img src="https://camo.githubusercontent.com/27616547b01ca8d5695bb33ebe5c889e9fe681cb/68747470733a2f2f63646e2e7261776769742e636f6d2f4d7572686166536f75736c692f6e67322d7368617265627574746f6e732f6d61737465722f6173736574732f627574746f6e732e706e67" data-canonical-src="https://cdn.rawgit.com/MurhafSousli/ngx-sharebuttons/master/assets/logo.svg" style="max-width:100%;"></a>
-  </p>
-
-
-
-___
+<p align="center">
+  <img height="200px" width="200px" style="text-align: center;" src="https://cdn.rawgit.com/MurhafSousli/ngx-sharebuttons/master/assets/logo.svg">
+  <h1 align="center">Angular Share Buttons</h1>
+  <p align="center"><img src="https://image.ibb.co/eY16JG/buttons.png" alt="Capture" border="0"></p>
+</p>
 
 [![npm](https://img.shields.io/badge/demo-online-ed1c46.svg)](https://murhafsousli.github.io/ngx-sharebuttons/)
-[![npm](https://img.shields.io/npm/v/ngx-sharebuttons.svg?maxAge=2592000?style=plastic)](https://www.npmjs.com/package/ngx-sharebuttons) 
+[![npm](https://img.shields.io/npm/v/@ngx-share/core.svg?maxAge=2592000?style=plastic)](https://www.npmjs.com/package/@ngx-share/core)
 [![Build Status](https://travis-ci.org/MurhafSousli/ngx-sharebuttons.svg?branch=master)](https://travis-ci.org/MurhafSousli/ngx-sharebuttons) 
-[![Coverage Status](https://coveralls.io/repos/github/MurhafSousli/ngx-sharebuttons/badge.svg?branch=master)](https://coveralls.io/github/MurhafSousli/ngx-sharebuttons?branch=master)
-[![Join the chat at https://gitter.im/ngx-sharebuttons/Lobby](https://badges.gitter.im/ngx-sharebuttons/Lobby.svg)](https://gitter.im/ngx-sharebuttons/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 [![npm](https://img.shields.io/npm/l/express.svg?maxAge=2592000)](/LICENSE)
 
-**Supported services:**
+### Before you begin!
 
-`Facebook`, `Twitter`, `Pinterest`, `Whatsapp`, `Google`, `Tumbler`, `Reddit`, `StumbleUpOn`, `LinkedIn`
+This is the documentation for ngx-sharebuttons version 6.x (Angular >= 6)
 
-## Installation
+- For ngx-sharebuttons version 5.x (Angular >= 5), See this [documentation](/README_V5.md)
+- For ngx-sharebuttons version 4.x (Angular >= 5), See this [documentation](/README_V4.md)
+- For ngx-sharebuttons version 3.x (Angular 2 & 4), See this [documentation](https://github.com/MurhafSousli/ngx-sharebuttons/wiki)
 
-Install it with npm
+## Available buttons
 
-`npm install --save ngx-sharebuttons`
+`Facebook`, `Twitter`, `Google+`, `LinkedIn`, `Pinterest`, `WhatsApp`, `Messenger`, `Reddit`, `Tumblr`, `Telegram`, `Email`, `SMS`, `VK`, `StumbleUpOn`, `Xing`, `Copy link` and `Print`
 
-### SystemJS
-If you are using SystemJS, you should also adjust your configuration to point to the UMD bundle.
+## Packages
 
-In your systemjs config file, `map` needs to tell the System loader where to look for `ngx-sharebuttons`:
-```js
-map: {
-  'ngx-sharebuttons': 'node_modules/ngx-sharebuttons/bundles/ngx-sharebuttons.umd.js',
-}
-```
+The plugin is divided into 3 modules to make it possible to include only the stuff you use.
 
-Here is a working [plunker](https://plnkr.co/edit/BpV3UElDgdp0S9NPFRRO?p=preview), based on angular-quickstart.
+- [@ngx-share/core](lib/core) - Share button directive to convert any element to a share button.
+- [@ngx-share/button](lib/button) - Share button component to add buttons individually.
+- [@ngx-share/buttons](lib/buttons) - Share buttons component to add a collection of share buttons.
 
-## Add share buttons module
+## Issues
 
-Import **ShareButtonsModule** in the root module
+If you identify any errors in this component, or have an idea for an improvement, please open an [issue](https://github.com/MurhafSousli/ngx-sharebuttons/issues). I am excited to see what the community thinks of this project, and I would love your input!
 
-```ts
-import {ShareButtonsModule} from 'ngx-sharebuttons';
-@NgModule({
-  imports: [
-   //...
-   HttpModule, 
-   ShareButtonsModule.forRoot(),
-  // ...
-  ]
-})
-```
+## Support
 
-## Add share buttons
+[![npm](https://c5.patreon.com/external/logo/become_a_patron_button.png)](https://www.patreon.com/bePatron?u=5594898)
 
- - For all/some share buttons use:
-```
-<share-buttons></share-buttons>
-```
+## Author
 
- - For a single share button use:
-```
-<share-button button="facebook"></share-button>
-```
-Check [share buttons component doc](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Buttons-Component)
+ **Murhaf Sousli**
 
- - or you can convert any element to share button (useful if you are using a css framework like bootstrap or material)
-```
-<button md-raised-button shareButton="twitter"><i class="fa fa-twitter"></i></button>
-```
-Check [share button directive doc](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Directive)
+- [github/murhafsousli](https://github.com/MurhafSousli)
+- [twitter/murhafsousli](https://twitter.com/MurhafSousli)
+
+## More plugins by the author
+
+- [ngx-gallery](https://github.com/MurhafSousli/ngx-gallery)
+- [ngx-progressbar](https://github.com/MurhafSousli/ngx-progressbar)
+- [ngx-bar-rating](https://github.com/MurhafSousli/ngx-bar-rating)
+- [ngx-disqus](https://github.com/MurhafSousli/ngx-disqus)
+- [ngx-wordpress](https://github.com/MurhafSousli/ngx-wordpress)
+- [ngx-highlightjs](https://github.com/MurhafSousli/ngx-highlightjs)
+- [ngx-scrollbar](https://github.com/MurhafSousli/ngx-scrollbar)
+- [ng-teximate](https://github.com/MurhafSousli/ng-teximate)
