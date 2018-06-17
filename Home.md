@@ -9,13 +9,11 @@
 [![Build Status](https://travis-ci.org/MurhafSousli/ngx-sharebuttons.svg?branch=master)](https://travis-ci.org/MurhafSousli/ngx-sharebuttons) 
 [![npm](https://img.shields.io/npm/l/express.svg?maxAge=2592000)](/LICENSE)
 
-### Before you begin!
+### This is the documentation for @ngx-share/button` version 6.x (Angular >= 6)
 
-This is the documentation for ngx-sharebuttons version 6.x (Angular >= 6)
-
-- For ngx-sharebuttons version 5.x (Angular >= 5), See this [documentation](/README_V5.md)
-- For ngx-sharebuttons version 4.x (Angular >= 5), See this [documentation](/README_V4.md)
-- For ngx-sharebuttons version 3.x (Angular 2 & 4), See this [documentation](https://github.com/MurhafSousli/ngx-sharebuttons/wiki)
+- For ngx-sharebuttons version 5.x (Angular >= 5), See this [documentation](https://github.com/MurhafSousli/ngx-sharebuttons/blob/master/README_V5.md)
+- For ngx-sharebuttons version 4.x (Angular >= 5), See this [documentation](https://github.com/MurhafSousli/ngx-sharebuttons/blob/master/README_V4.MD)
+- For ngx-sharebuttons version 3.x (Angular 2 & 4), See this [documentation](https://github.com/MurhafSousli/ngx-sharebuttons/blob/master/README_V3.md)
 
 ## Available buttons
 
@@ -25,9 +23,9 @@ This is the documentation for ngx-sharebuttons version 6.x (Angular >= 6)
 
 The plugin is divided into 3 modules to make it possible to include only the stuff you use.
 
-- [@ngx-share/core](lib/core) - Share button directive to convert any element to a share button.
-- [@ngx-share/button](lib/button) - Share button component to add buttons individually.
-- [@ngx-share/buttons](lib/buttons) - Share buttons component to add a collection of share buttons.
+- **@ngx-share/core** - Share button directive to convert any element to a share button.
+- **@ngx-share/button** - Share button component to add buttons individually.
+- **@ngx-share/buttons** - Share buttons component to add a collection of share buttons.
 
 ## Issues
 
