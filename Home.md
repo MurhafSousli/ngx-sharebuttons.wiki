@@ -9,7 +9,7 @@
 [![Build Status](https://travis-ci.org/MurhafSousli/ngx-sharebuttons.svg?branch=master)](https://travis-ci.org/MurhafSousli/ngx-sharebuttons) 
 [![npm](https://img.shields.io/npm/l/express.svg?maxAge=2592000)](/LICENSE)
 
-### This is the documentation for latest version 6.x (Angular >= 6)
+### This is the documentation for the latest version 6.x (Angular >= 6)
 
 - For ngx-sharebuttons version 5.x (Angular >= 5), See this [documentation](https://github.com/MurhafSousli/ngx-sharebuttons/blob/master/README_V5.md)
 - For ngx-sharebuttons version 4.x (Angular >= 5), See this [documentation](https://github.com/MurhafSousli/ngx-sharebuttons/blob/master/README_V4.MD)
