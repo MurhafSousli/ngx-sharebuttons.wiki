@@ -42,13 +42,3 @@ If you identify any errors in this component, or have an idea for an improvement
 - [github/murhafsousli](https://github.com/MurhafSousli)
 - [twitter/murhafsousli](https://twitter.com/MurhafSousli)
 
-## More plugins by the author
-
-- [ngx-gallery](https://github.com/MurhafSousli/ngx-gallery)
-- [ngx-progressbar](https://github.com/MurhafSousli/ngx-progressbar)
-- [ngx-bar-rating](https://github.com/MurhafSousli/ngx-bar-rating)
-- [ngx-disqus](https://github.com/MurhafSousli/ngx-disqus)
-- [ngx-wordpress](https://github.com/MurhafSousli/ngx-wordpress)
-- [ngx-highlightjs](https://github.com/MurhafSousli/ngx-highlightjs)
-- [ngx-scrollbar](https://github.com/MurhafSousli/ngx-scrollbar)
-- [ng-teximate](https://github.com/MurhafSousli/ng-teximate)
