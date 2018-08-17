@@ -1,6 +1,6 @@
 By default, **FontAwesome** icons' aliases are configured in the share buttons packages, however the icons are not loaded out of the box, they should be imported manually.
 
-A good place to import the icons is in `src/polyfills.ts` file, but since there are too many icons to import, it is more elegant to have the icons imported in their own file
+A good place to import the icons is in `src/main.ts` file, but since there are too many icons to import, it is more elegant to have the icons imported in their own file
 
 Create a new file `src/icons.ts`, the following code includes all the icons this package uses, so you should exclude the icons you do not need.
 
@@ -41,7 +41,7 @@ library.add(...shareButtonsIcons);
 
 > Make sure you use the deep link to import an icon to avoid importing the rest in your bundle.
 
-Now in `src/polyfills.ts`, add the following line:
+Now in `src/main.ts`, add the following line:
 
 ```ts
 import './icons';
