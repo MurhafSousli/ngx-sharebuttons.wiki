@@ -16,7 +16,7 @@ npm i -S @fortawesome/fontawesome-svg @fortawesome/angular-fontawesome @fortawes
 **YARN**
 
 ```bash
-yarn add @ngx-share/{core,button}
+yarn add @ngx-share/core @ngx-share/button
 yarn add @fortawesome/fontawesome-svg @fortawesome/angular-fontawesome @fortawesome/free-solid-svg-icons free-brands-svg-icons
 ```
 
