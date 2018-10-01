@@ -10,14 +10,14 @@ Use `<share-buttons>` to add a collection of share buttons.
 
 ```bash
 npm i -S @ngx-share/core @ngx-share/button @ngx-share/buttons
-npm i -S @fortawesome/fontawesome-svg @fortawesome/angular-fontawesome @fortawesome/free-solid-svg-icons free-brands-svg-icons
+npm i -S @fortawesome/fontawesome-svg @fortawesome/angular-fontawesome @fortawesome/free-solid-svg-icons @fortawesome/free-brands-svg-icons
 ```
 
 **YARN**
 
 ```bash
 yarn add @ngx-share/core @ngx-share/button @ngx-share/buttons
-yarn add @fortawesome/fontawesome-svg @fortawesome/angular-fontawesome @fortawesome/free-solid-svg-icons free-brands-svg-icons
+yarn add @fortawesome/fontawesome-svg @fortawesome/angular-fontawesome @fortawesome/free-solid-svg-icons @fortawesome/free-brands-svg-icons
 ```
 
 ### Usage
