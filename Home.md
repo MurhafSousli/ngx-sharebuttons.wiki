@@ -29,13 +29,15 @@ The plugin is divided into 3 modules:
 - **[Share button module](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Component)** - Share button component to add buttons individually.
 - **[Share buttons module](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Buttons-Component)** - Share buttons component to add a collection of share buttons.
 
+## Support
+
+Please give **NgxShare** a :star: 
+
+[![npm](https://c5.patreon.com/external/logo/become_a_patron_button.png)](https://www.patreon.com/bePatron?u=5594898)
+
 ## Issues
 
 If you identify any errors in this component, or have an idea for an improvement, please open an [issue](https://github.com/MurhafSousli/ngx-sharebuttons/issues). I am excited to see what the community thinks of this project, and I would love your input!
-
-## Support
-
-[![npm](https://c5.patreon.com/external/logo/become_a_patron_button.png)](https://www.patreon.com/bePatron?u=5594898)
 
 ## Author
 
