@@ -31,7 +31,7 @@ The plugin is divided into 3 modules:
 
 ## Support
 
-Please give **NgxShare** a :star: 
+Please give **NgxShareButtons** a :star: 
 
 [![npm](https://c5.patreon.com/external/logo/become_a_patron_button.png)](https://www.patreon.com/bePatron?u=5594898)
 
