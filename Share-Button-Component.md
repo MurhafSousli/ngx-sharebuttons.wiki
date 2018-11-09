@@ -10,7 +10,7 @@ Use `<share-button>` component to add share buttons individually.
 
 ```bash
 npm i -S @ngx-share/core @ngx-share/button @angular/cdk
-npm i -S  @fortawesome/fontawesome-svg-core @fortawesome/angular-fontawesome @fortawesome/free-solid-svg-icons @fortawesome/free-brands-svg-icons
+npm i -S @fortawesome/fontawesome-svg-core @fortawesome/angular-fontawesome @fortawesome/free-solid-svg-icons @fortawesome/free-brands-svg-icons
 ```
 
 **YARN**
