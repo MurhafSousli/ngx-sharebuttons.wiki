@@ -10,13 +10,13 @@ Convert any element to a share button using `[shareButton]` directive.
 **NPM**
 
 ```bash
-npm i -S @ngx-share/core
+npm i -S @ngx-share/core @angular/cdk
 ```
 
 **YARN**
 
 ```bash
-yarn add @ngx-share/core
+yarn add @ngx-share/core @angular/cdk
 ```
 
 ### Usage
@@ -43,18 +43,18 @@ The most basic usage to create a share button is `shareButton={{buttonName}}` on
 <button shareButton="pinterest">Pin</button>
 ```
 
-To use the default icons and colors, Inject **ShareButtons** service in your component then access the properties from the template
+To get the default icons and colors, you can inject **ShareService** in your component and access the properties from the template
 
 Component:
 
 ```ts
-import { ShareButtons } from '@ngx-share/core';
+import { ShareService } from '@ngx-share/core';
 
 @Component({
   // ...
 })
 export class MyComponent {
-  constructor(public share: ShareButtons) {
+  constructor(public share: ShareService) {
   }
 }
 ```
