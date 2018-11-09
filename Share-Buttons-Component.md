@@ -39,7 +39,7 @@ import { ShareButtonsModule } from '@ngx-share/buttons';
 Import the theme in the global style `src/styles.scss`
 
 ```css
-@import '~@ngx-share/button/styles/themes/default/default-theme';
+@import '~@ngx-share/button/themes/default/default-theme';
 ```
 
 _Check [all themes](https://murhafsousli.github.io/ngx-sharebuttons/#/themes)_
