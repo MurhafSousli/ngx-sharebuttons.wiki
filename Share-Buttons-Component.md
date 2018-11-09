@@ -9,14 +9,14 @@ Use `<share-buttons>` to add a collection of share buttons.
 **NPM**
 
 ```bash
-npm i -S @ngx-share/core @ngx-share/button @ngx-share/buttons
+npm i -S @ngx-share/core @ngx-share/button @ngx-share/buttons @angular/cdk
 npm i -S @fortawesome/fontawesome-svg-core @fortawesome/angular-fontawesome @fortawesome/free-solid-svg-icons @fortawesome/free-brands-svg-icons
 ```
 
 **YARN**
 
 ```bash
-yarn add @ngx-share/core @ngx-share/button @ngx-share/buttons
+yarn add @ngx-share/core @ngx-share/button @ngx-share/buttons @angular/cdk
 yarn add @fortawesome/fontawesome-svg-core @fortawesome/angular-fontawesome @fortawesome/free-solid-svg-icons @fortawesome/free-brands-svg-icons
 ```
 
@@ -36,10 +36,9 @@ import { ShareButtonsModule } from '@ngx-share/buttons';
 })
 ```
 
-Import icons, core styles and theme from the global style `src/styles.scss`
+Import the theme in the global style `src/styles.scss`
 
 ```css
-@import '~@ngx-share/button/styles/share-buttons';
 @import '~@ngx-share/button/styles/themes/default/default-theme';
 ```
 
