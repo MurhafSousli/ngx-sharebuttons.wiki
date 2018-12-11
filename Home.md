@@ -12,23 +12,32 @@
 [![npm](https://img.shields.io/npm/dm/@ngx-share/core.svg)](https://www.npmjs.com/package/@ngx-share/core)
 [![npm](https://img.shields.io/npm/l/express.svg?maxAge=2592000)](https://github.com/MurhafSousli/ngx-sharebuttons/blob/master/LICENSE)
 
-### This is the documentation for the latest version 6.x (Angular >= 6)
-
-- For ngx-sharebuttons version 5.x (Angular >= 5), See this [documentation](https://github.com/MurhafSousli/ngx-sharebuttons/blob/master/README_V5.md)
-- For ngx-sharebuttons version 4.x (Angular >= 5), See this [documentation](https://github.com/MurhafSousli/ngx-sharebuttons/blob/master/README_V4.MD)
-- For ngx-sharebuttons version 3.x (Angular 2 & 4), See this [documentation](https://github.com/MurhafSousli/ngx-sharebuttons/blob/master/README_V3.md)
-
-## Available buttons
-
-`Facebook`, `Twitter`, `Google+`, `LinkedIn`, `Pinterest`, `WhatsApp`, `Messenger`, `Reddit`, `Tumblr`, `Telegram`, `Email`, `SMS`, `VK`, `StumbleUpOn`, `Xing`, `Copy link` and `Print`
-
 ## Packages
+
+The plugin is divided into 3 modules to make it possible to include only the stuff you use.
+
+- **@ngx-share/core** - Share button directive to convert any element to a share button.
+- **@ngx-share/button** - Share button component to add buttons individually.
+- **@ngx-share/buttons** - Share buttons component to add a collection of share buttons.
+
 
 The plugin is divided into 3 modules:
 
-- **[Share directive module](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Directive)** - Share button directive to convert any element to a share button.
-- **[Share button module](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Component)** - Share button component to add buttons individually.
-- **[Share buttons module](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Buttons-Component)** - Share buttons component to add a collection of share buttons.
+- **[Share directive module](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Directive)** - Share button directive to convert any element to a share button ([compodoc](https://murhafsousli.github.io/ngx-sharebuttons/core)).
+- **[Share button module](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Component)** - Share button component to add buttons individually ([compodoc](https://murhafsousli.github.io/ngx-sharebuttons/button)).
+- **[Share buttons module](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Buttons-Component)** - Share buttons component to add a collection of share buttons ([compodoc](https://murhafsousli.github.io/ngx-sharebuttons/buttons)).
+
+## Available buttons
+
+`Facebook`, `Twitter`, `Google+`, `LinkedIn`, `Pinterest`, `WhatsApp`, `Messenger`, `Reddit`, `Tumblr`, `Telegram`, `Email`, `SMS`, `VK`, `Mix`, `Xing`, `Copy link` and `Print`
+
+
+## Older versions
+
+- For `@ngx-share/buttons` v6.x (Angular 6) See the [WIKI documentation](https://github.com/MurhafSousli/ngx-sharebuttons/wiki) + see the [changelog](/CHANGELOG.MD)
+- For `@ngx-share/buttons` v5.x (Angular 5), See this [documentation](/README_V5.md)
+- For `ngx-sharebuttons` v4.x (Angular 5), See this [documentation](/README_V4.md)
+- For `ngx-sharebuttons` v3.x (Angular 2 & 4), See this [documentation](/README_V3.md)
 
 ## Support
 
