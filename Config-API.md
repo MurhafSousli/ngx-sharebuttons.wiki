@@ -3,10 +3,10 @@ To use custom options that applies on all share buttons components across your a
 **Example:**
 
 ```ts
-import { ShareButtonsOptions } from '@ngx-share/core';
+import { ShareButtonsConfig } from '@ngx-share/core';
 import { ShareButtonsModule } from '@ngx-share/buttons';
 
-const customOptions: ShareButtonsOptions = {
+const customConfig: ShareButtonsConfig = {
   include: ['facebook', 'twitter', 'google'],
   exclude: ['tumblr', 'stumble', 'vk'],
   theme: 'modern-light',
@@ -17,7 +17,7 @@ const customOptions: ShareButtonsOptions = {
 @NgModule({
   imports: [
     // the module you choice 'ShareModule', 'ShareButtonModule' or 'ShareButtonsModule'
-    ShareButtonsModule.forRoot({ options: customOptions })
+    ShareButtonsModule.withConfig(customConfig)
   ]
 })
 ```
@@ -26,6 +26,7 @@ const customOptions: ShareButtonsOptions = {
 
 | Option         | Default value | Description                                                     |
 | -------------- | ------------- | --------------------------------------------------------------- |
+| prop           | SHARE_BUTTONS | Contains the properties for all share buttons.                  |
 | include        | [ ]           | Include certain buttons. Button's order will be as you type it. |
 | exclude        | [ ]           | Exclude certain buttons.                                        |
 | size           | 0             | Buttons default size.                                           |
@@ -66,7 +67,7 @@ You can change the buttons properties such as button icon and text
 import { ShareButtonsModule } from '@ngx-share/buttons';
 import { faFacebookSquare, faTwitterSquare } from '@fortawesome/free-brands-svg-icons';
 
-const customProp = {
+const customConfig = {
   facebook: {
     icon: ['fab', 'fa-facebook-official'],
     text: 'Share'
@@ -80,7 +81,7 @@ const customProp = {
 
 @NgModule({
   imports: [
-    ShareButtonsModule.forRoot({ prop: customProp })
+    ShareButtonsModule.withConfig(customConfig)
   ]
 })
 ```
