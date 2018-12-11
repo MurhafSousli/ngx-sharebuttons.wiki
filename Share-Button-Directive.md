@@ -30,7 +30,7 @@ import { ShareModule } from '@ngx-share/core';
   imports: [
     HttpClientModule,      // (Required) for share counts
     HttpClientJsonpModule, // (Optional) Add if you want Tumblr share counts
-    ShareModule.forRoot()
+    ShareModule
   ]
 })
 ```
