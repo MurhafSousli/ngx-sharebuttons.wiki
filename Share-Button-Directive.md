@@ -68,7 +68,7 @@ Template:
 </button>
 
 <!--Material example-->
-<button md-icon-button shareButton="telegram" [style.color]="share.prop.telegram.color">
+<button mat-icon-button shareButton="telegram" [style.color]="share.prop.telegram.color">
   <fa-icon [icon]="share.prop.telegram.icon" size="lg"></fa-icon>
 </button>
 ```
