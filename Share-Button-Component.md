@@ -31,7 +31,7 @@ import { ShareButtonModule } from '@ngx-share/button';
   imports: [
     HttpClientModule,      // (Required) for share counts
     HttpClientJsonpModule, // (Optional) For Tumblr counts
-    ShareButtonModule.forRoot()
+    ShareButtonModule
   ]
 })
 ```
