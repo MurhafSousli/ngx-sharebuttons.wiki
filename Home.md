@@ -14,13 +14,6 @@
 
 ## Packages
 
-The plugin is divided into 3 modules to make it possible to include only the stuff you use.
-
-- **@ngx-share/core** - Share button directive to convert any element to a share button.
-- **@ngx-share/button** - Share button component to add buttons individually.
-- **@ngx-share/buttons** - Share buttons component to add a collection of share buttons.
-
-
 The plugin is divided into 3 modules:
 
 - **[Share directive module](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Directive)** - Share button directive to convert any element to a share button ([compodoc](https://murhafsousli.github.io/ngx-sharebuttons/core)).
