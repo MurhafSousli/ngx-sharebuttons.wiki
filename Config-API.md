@@ -31,8 +31,8 @@ const customConfig: ShareButtonsConfig = {
 | exclude        | [ ]           | Exclude certain buttons.                                        |
 | size           | 0             | Buttons default size.                                           |
 | theme          | null          | Button theme name.                                              |
-| dialogWidth    | 500           | Share popup window width.                                       |
-| dialogHeight   | 400           | Share popup window height.                                      |
+| windowWidth    | 500           | Share popup window width.                                       |
+| windowHeight   | 400           | Share popup window height.                                      |
 | url            | null          | Override url meta tag.                                          |
 | title          | null          | Override title meta tag.                                        |
 | description    | null          | Override description meta tag.                                  |
