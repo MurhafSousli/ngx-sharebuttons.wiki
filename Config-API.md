@@ -68,15 +68,17 @@ import { ShareButtonsModule } from '@ngx-share/buttons';
 import { faFacebookSquare, faTwitterSquare } from '@fortawesome/free-brands-svg-icons';
 
 const customConfig = {
-  facebook: {
-    icon: ['fab', 'fa-facebook-official'],
-    text: 'Share'
-  },
-  twitter: {
-    icon: ['fab', 'fa-twitter-square'],
-    text: 'Tweet'
-  },
-  // and so on...
+  prop: {
+    facebook: {
+      icon: ['fab', 'fa-facebook-official'],
+      text: 'Share'
+    },
+    twitter: {
+      icon: ['fab', 'fa-twitter-square'],
+      text: 'Tweet'
+    },
+    // and so on...
+  }
 };
 
 @NgModule({
