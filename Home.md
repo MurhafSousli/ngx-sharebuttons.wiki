@@ -22,7 +22,7 @@ The library is divided into 3 modules:
 
 ## Available buttons
 
-`Facebook`, `Twitter`, `Google+`, `LinkedIn`, `Pinterest`, `WhatsApp`, `Messenger`, `Reddit`, `Tumblr`, `Telegram`, `Email`, `SMS`, `VK`, `Mix`, `Xing`, `Copy link` and `Print`
+`Facebook`, `Twitter`, `LinkedIn`, `Pinterest`, `WhatsApp`, `Messenger`, `Reddit`, `Tumblr`, `Telegram`, `Email`, `SMS`, `VK`, `Mix`, `Xing`, `Copy link` and `Print`
 
 
 ## Older versions
