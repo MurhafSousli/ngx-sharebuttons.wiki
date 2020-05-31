@@ -12,6 +12,8 @@
 [![npm](https://img.shields.io/npm/dm/@ngx-share/core.svg)](https://www.npmjs.com/package/@ngx-share/core)
 [![npm](https://img.shields.io/npm/l/express.svg?maxAge=2592000)](https://github.com/MurhafSousli/ngx-sharebuttons/blob/master/LICENSE)
 
+ > NOTE: The current docs are outdated < 8, see https://ngx-sharebuttons.netlify.app/ until it gets updated :) Thanks!
+
 ## Packages
 
 The library is divided into 3 modules:
