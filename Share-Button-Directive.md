@@ -10,13 +10,7 @@ Convert any element to a share button using `[shareButton]` directive.
 **NPM**
 
 ```bash
-npm i -S @ngx-share/core @angular/cdk
-```
-
-**YARN**
-
-```bash
-yarn add @ngx-share/core @angular/cdk
+npm i -S @ngx-sharebuttons @angular/cdk
 ```
 
 ### Usage
@@ -24,12 +18,10 @@ yarn add @ngx-share/core @angular/cdk
 Import `ShareModule` in your module
 
 ```ts
-import { ShareModule } from '@ngx-share/core';
+import { ShareModule } from 'ngx-sharebuttons';
 
 @NgModule({
   imports: [
-    HttpClientModule,      // (Required) for share counts
-    HttpClientJsonpModule, // (Optional) Add if you want Tumblr share counts
     ShareModule
   ]
 })
@@ -45,35 +37,21 @@ The most basic usage to create a share button is `shareButton={{buttonName}}` on
 
 To get the default icons and colors, you can inject **ShareService** in your component and access the properties from the template
 
-Component:
-
-```ts
-import { ShareService } from '@ngx-share/core';
-
-@Component({
-  // ...
-})
-export class MyComponent {
-  constructor(public share: ShareService) {
-  }
-}
-```
-
 Template:
 
 ```html
-<!--Set color and icon-->
-<button shareButton="twitter" [style.backgroundColor]="share.prop.twitter.color">
-  <fa-icon [icon]="share.prop.twitter.icon" size="lg"></fa-icon>
+<button mat-fab shareButton="facebook" #fbBtn="shareButton"
+        [style.backgroundColor]="fbBtn?.color">
+  <fa-icon *ngIf="fbBtn.icon" [icon]="fbBtn.icon"></fa-icon>
 </button>
 
-<!--Material example-->
-<button mat-icon-button shareButton="telegram" [style.color]="share.prop.telegram.color">
-  <fa-icon [icon]="share.prop.telegram.icon" size="lg"></fa-icon>
+<button mat-fab shareButton="twitter" #twtBtn="shareButton" 
+        [style.backgroundColor]="twtBtn?.color">
+  <fa-icon *ngIf="twtBtn.icon" [icon]="twtBtn.icon"></fa-icon>
 </button>
 ```
 
-Check [ShareButton Directive Demo](https://murhafsousli.github.io/ngx-sharebuttons/#/share-button-directive).
+Check [ShareButton Directive Demo](https://ngx-sharebuttons.netlify.app/#/share-button-directive).
 
 ### Available Inputs / Outputs
 
@@ -86,7 +64,5 @@ Check [ShareButton Directive Demo](https://murhafsousli.github.io/ngx-sharebutto
 | [image]         | null          | Override image meta tag for Pinterest only.                     |
 | [tags]          | null          | Override tags for Tumblr and Twitter.                           |
 | [autoSetMeta]   | true          | Auto set meta tags inputs from the SEO meta tags.               |
-| [getCount]      | false         | Gets and emits share counts.                                    |
 | (opened)        | button name   | Stream that emits when share window has opened.                 |
 | (closed)        | button name   | Stream that emits when share dialog has closed.                 |
-| (count)         | share count   | Stream that emits share count of the share URL.                 |
