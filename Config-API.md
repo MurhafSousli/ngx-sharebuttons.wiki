@@ -3,8 +3,8 @@ To use custom options that applies on all share buttons components across your a
 **Example:**
 
 ```ts
-import { ShareButtonsConfig } from '@ngx-share/core';
-import { ShareButtonsModule } from '@ngx-share/buttons';
+import { ShareButtonsConfig } from 'ngx-sharebuttons';
+import { ShareButtonsModule } from 'ngx-sharebuttons/buttons';
 
 const customConfig: ShareButtonsConfig = {
   include: ['facebook', 'twitter', 'google'],
@@ -64,7 +64,7 @@ The option `autoSetMeta` reads the SEO meta tags from the document head, if any 
 You can change the buttons properties such as button icon and text
 
 ```ts
-import { ShareButtonsModule } from '@ngx-share/buttons';
+import { ShareButtonsModule } from '@ngx-sharebuttons/buttons';
 import { faFacebookSquare, faTwitterSquare } from '@fortawesome/free-brands-svg-icons';
 
 const customConfig = {
