@@ -2,25 +2,29 @@ There are several classes that help you to create your custom styles
 
 ```scss
 .sb-moon-theme {
-  &.sb-group {
-    /** ... share buttons container */
-  }
-  .sb-wrapper { /** ... share button wrapper */
+  // share button wrapper
+  .sb-wrapper {
+    // You can get default button color using the CSS variable
     background-color: var(--button-color);
-
-    .sb-inner { /** ... inner wrapper */
-      .sb-content { /** ... content wrapper */
-        .sb-icon { /** ... icon wrapper */ }
-        .sb-text { /** ... text wrapper */ }
-       }
-      .sb-count { /** ... count wrapper */ }
+    // Content wrapper
+    .sb-content {
+      // Icon wrapper
+      .sb-icon {
+      }
+      // Text wrapper
+      .sb-text {
+      }
     }
 
     // For conditional styles
-    &.sb-show-icon.sb-show-text.sb-show-count {
-      /** ... Apply when icon, text and count are shown */
-      .sb-icon { /** ... icon wrapper */ }
-      .sb-text { /** ... text wrapper */ }
+    // E.g. Apply when icon, text are shown
+    &.sb-show-icon.sb-show-text {
+       // Icon wrapper
+      .sb-icon {
+      }
+      // Text wrapper
+      .sb-text {
+      }
     }
   }
 }
