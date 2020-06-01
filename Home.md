@@ -39,13 +39,6 @@
 15. Copy link
 16. Print
 
-## Older versions
-
-- For `@ngx-share/buttons` v6.x (Angular 6) See the [WIKI documentation](https://github.com/MurhafSousli/ngx-sharebuttons/wiki) + see the [changelog](/CHANGELOG.MD)
-- For `@ngx-share/buttons` v5.x (Angular 5), See this [documentation](/README_V5.md)
-- For `ngx-sharebuttons` v4.x (Angular 5), See this [documentation](/README_V4.md)
-- For `ngx-sharebuttons` v3.x (Angular 2 & 4), See this [documentation](/README_V3.md)
-
 ## Support
 
 Please give **NgxShareButtons** a :star: 
