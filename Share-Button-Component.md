@@ -9,15 +9,8 @@ Use `<share-button>` component to add share buttons individually.
 **NPM**
 
 ```bash
-npm i -S @ngx-share/core @ngx-share/button @angular/cdk
-npm i -S @fortawesome/fontawesome-svg-core @fortawesome/angular-fontawesome @fortawesome/free-solid-svg-icons @fortawesome/free-brands-svg-icons
-```
-
-**YARN**
-
-```bash
-yarn add @ngx-share/core @ngx-share/button @angular/cdk
-yarn add @fortawesome/fontawesome-svg-core @fortawesome/angular-fontawesome @fortawesome/free-solid-svg-icons @fortawesome/free-brands-svg-icons
+npm i ngx-sharebuttons @angular/cdk
+npm i @fortawesome/fontawesome-svg-core @fortawesome/angular-fontawesome @fortawesome/free-solid-svg-icons @fortawesome/free-brands-svg-icons
 ```
 
 ### Usage
@@ -25,12 +18,10 @@ yarn add @fortawesome/fontawesome-svg-core @fortawesome/angular-fontawesome @for
 Import `ShareButtonModule` in your module
 
 ```ts
-import { ShareButtonModule } from '@ngx-share/button';
+import { ShareButtonModule } from 'ngx-sharebuttons';
 
 @NgModule({
   imports: [
-    HttpClientModule,      // (Required) for share counts
-    HttpClientJsonpModule, // (Optional) For Tumblr counts
     ShareButtonModule
   ]
 })
@@ -39,7 +30,7 @@ import { ShareButtonModule } from '@ngx-share/button';
 Import the theme in the global style `src/styles.scss`
 
 ```css
-@import '~@ngx-share/button/themes/default/default-theme';
+@import '~ngx-sharebuttons/themes/default/default-theme';
 ```
 
 _Check all themes [here](https://murhafsousli.github.io/ngx-sharebuttons/#/themes)_
@@ -51,7 +42,7 @@ Now you can use the component in your template
 <share-button button="twitter"></share-button>
 ```
 
-Check [ShareButton Component Demo](https://murhafsousli.github.io/ngx-sharebuttons/#/share-button-component).
+Check [ShareButton Component Demo](https://ngx-sharebuttons.netlify.app/#/themes).
 
 ### Available Inputs / Outputs
 
@@ -70,7 +61,5 @@ Check [ShareButton Component Demo](https://murhafsousli.github.io/ngx-sharebutto
 | [autoSetMeta]  | true          | Initializes meta tags inputs from the SEO meta tags.            |
 | [showIcon]     | true          | Show button icon.                                               |
 | [showText]     | false         | Show button text.                                               |
-| [showCount]    | false         | Show share count.                                               |
 | (opened)       | button name   | Stream that emits when share dialog has opened.                 |
 | (closed)       | button name   | Stream that emits when share dialog has closed.                 |
-| (count)        | share count   | Stream that emits share count of the share URL.                 |
