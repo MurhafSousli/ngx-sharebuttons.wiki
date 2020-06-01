@@ -9,15 +9,8 @@ Use `<share-buttons>` to add a collection of share buttons.
 **NPM**
 
 ```bash
-npm i -S @ngx-share/core @ngx-share/button @ngx-share/buttons @angular/cdk
-npm i -S @fortawesome/fontawesome-svg-core @fortawesome/angular-fontawesome @fortawesome/free-solid-svg-icons @fortawesome/free-brands-svg-icons
-```
-
-**YARN**
-
-```bash
-yarn add @ngx-share/core @ngx-share/button @ngx-share/buttons @angular/cdk
-yarn add @fortawesome/fontawesome-svg-core @fortawesome/angular-fontawesome @fortawesome/free-solid-svg-icons @fortawesome/free-brands-svg-icons
+npm i ngx-sharebuttons @angular/cdk
+npm i @fortawesome/fontawesome-svg-core @fortawesome/angular-fontawesome @fortawesome/free-solid-svg-icons @fortawesome/free-brands-svg-icons
 ```
 
 ### Usage
@@ -25,12 +18,10 @@ yarn add @fortawesome/fontawesome-svg-core @fortawesome/angular-fontawesome @for
 Import `ShareButtonsModule` in your module
 
 ```ts
-import { ShareButtonsModule } from '@ngx-share/buttons';
+import { ShareButtonsModule } from 'ngx-sharebuttons';
 
 @NgModule({
   imports: [
-    HttpClientModule,      // (Required) for share counts
-    HttpClientJsonpModule, // (Optional) for Tumblr counts
     ShareButtonsModule
   ]
 })
@@ -39,10 +30,10 @@ import { ShareButtonsModule } from '@ngx-share/buttons';
 Import the theme in the global style `src/styles.scss`
 
 ```css
-@import '~@ngx-share/button/themes/default/default-theme';
+@import '~ngx-sharebuttons/themes/default/default-theme';
 ```
 
-_Check [all themes](https://murhafsousli.github.io/ngx-sharebuttons/#/themes)_
+_Check [all themes](https://ngx-sharebuttons.netlify.app/#/themes)_
 
 Now you can use the component in your template
 
@@ -50,7 +41,7 @@ Now you can use the component in your template
 <share-buttons></share-buttons>
 ```
 
-Check [ShareButtons Component Demo](https://murhafsousli.github.io/ngx-sharebuttons/#/share-buttons-component)
+Check [ShareButtons Component Demo](https://ngx-sharebuttons.netlify.app/#/share-buttons-component)
 
 ### Available Inputs / Outputs
 
@@ -69,7 +60,5 @@ Check [ShareButtons Component Demo](https://murhafsousli.github.io/ngx-sharebutt
 | [autoSetMeta]  | true          | Initializes meta tags inputs from the SEO meta tags.            |
 | [showIcon]     | true          | Show button icon.                                               |
 | [showText]     | false         | Show button text.                                               |
-| [showCount]    | false         | Show share count.                                               |
 | (opened)       | button name   | Stream that emits when share dialog has opened.                 |
 | (closed)       | button name   | Stream that emits when share dialog has closed.                 |
-| (count)        | share count   | Stream that emits the share count of the URL.                   |
