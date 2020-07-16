@@ -41,6 +41,10 @@ const customConfig: ShareButtonsConfig = {
 | autoSetMeta    | true          | Initializes meta tags inputs from the SEO meta tags.            |
 | gaTracking     | false         | Roll sharing stats automatically into your Google Analytics.    |
 | twitterAccount | null          | Add via @accountName at the end of the tweets.                  |
+| sharerMethod   | 'anchor'      | The method used to open share, either 'anchor' or 'window'.     |
+| sharerTarget   | '_blank'      | The target attribute value, [learn more](https://www.w3schools.com/tags/att_a_target.asp). |
+| windowObj      | window        | In case ionic is used, window object can be replaced ionic's native one. |
+| windowFuncName | 'open'        | The name of the function used to open the window.               |
 
 ***
 
