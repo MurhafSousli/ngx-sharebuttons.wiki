@@ -18,7 +18,7 @@ npm i @fortawesome/fontawesome-svg-core @fortawesome/angular-fontawesome @fortaw
 Import `ShareButtonsModule` in your module
 
 ```ts
-import { ShareButtonsModule } from 'ngx-sharebuttons';
+import { ShareButtonsModule } from 'ngx-sharebuttons/buttons';
 
 @NgModule({
   imports: [
