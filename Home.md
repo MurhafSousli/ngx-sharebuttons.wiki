@@ -1,5 +1,5 @@
 <p align="center">
-  <img height="200px" width="200px" style="text-align: center;" src="https://cdn.rawgit.com/MurhafSousli/ngx-sharebuttons/master/assets/logo.svg">
+  <img height="200px" width="200px" style="text-align: center;" src="https://camo.githubusercontent.com/293f632ac31823485bed212385d9cb12514f23ec7070ae7c86d67847da588bc4/68747470733a2f2f72617763646e2e6769746861636b2e636f6d2f4d7572686166536f75736c692f6e67782d7368617265627574746f6e732f313332373965643737633437666539646437623631653464616433646564366430323438386332662f70726f6a656374732f6e67782d7368617265627574746f6e732d64656d6f2f7372632f6173736574732f696d672f6c6f676f2e737667">
   <h1 align="center">Angular Share Buttons</h1>
   <p align="center"><img width="500px" src="https://user-images.githubusercontent.com/8130692/83341721-ed8f7100-a2e6-11ea-8eed-f1a6945487c0.png" alt="Capture" border="0"></p>
 </p>
