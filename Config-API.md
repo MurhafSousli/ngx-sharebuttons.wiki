@@ -45,6 +45,10 @@ const customConfig: ShareButtonsConfig = {
 | sharerTarget   | '_blank'      | The target attribute value, [learn more](https://www.w3schools.com/tags/att_a_target.asp). |
 | windowObj      | window        | In case ionic is used, window object can be replaced ionic's native one. |
 | windowFuncName | 'open'        | The name of the function used to open the window.               |
+| moreButtonIcon | 'ellipsis-h'  | More button icon in `<share-buttons>` component.                |
+| lessButtonIcon | 'minus'       | Less button icon in `<share-buttons>` component.                |
+| moreButtonAriaLabel | 'Show more share buttons' | The aria label of more button in `<share-buttons>` component. |
+| lessButtonAriaLabel | 'Show less share buttons' | The aria label of less button in `<share-buttons>` component. |
 
 ***
 
