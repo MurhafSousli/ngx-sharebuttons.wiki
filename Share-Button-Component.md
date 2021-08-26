@@ -52,7 +52,7 @@ Check [ShareButton Component Demo](https://ngx-sharebuttons.netlify.app/#/themes
 | [theme]        | null          | Set button theme.                                               |
 | [text]         | null          | Custom button text.                                             |
 | [icon]         | null          | Custom button icon.                                             |
-| ~~[size]~~     | ~~0~~     | ~~Button size, e.g. -4, 2.5, 1...etc.~~ removed in v9.0.0           |
+| ~~[size]~~     | ~~0~~     | ~~Button size, e.g. -4, 2.5, 1...etc.~~ (removed in v9.0.0)         |
 | [url]          | current URL   | Sharing link.                                                   |
 | [title]        | null          | Override title meta tag for LinkedIn, Reddit and Email.         |
 | [description]  | null          | Override description meta tag for LinkedIn, WhatsApp, Messenger, Telegram, Pinterest and Email|
