@@ -4,8 +4,6 @@ There are several classes that help you to create your custom styles
 .sb-moon-theme {
   // share button wrapper
   .sb-wrapper {
-    // You can get default button color using the CSS variable
-    background-color: var(--button-color);
     // Content wrapper
     .sb-content {
       // Icon wrapper
