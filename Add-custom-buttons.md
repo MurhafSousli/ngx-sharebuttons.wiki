@@ -15,6 +15,7 @@ ngOnInit() {
     text: 'My Portfolio Link',
     color: '#FF4040',
     icon: ['far', 'grin-stars'],
+    params: {},
     share: {
       desktop: 'https://murhaf-portfolio-c9f10.web.app/'
     },
