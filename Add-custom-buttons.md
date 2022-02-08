@@ -10,8 +10,8 @@ constructor(private share: ShareService) {
 }
 
 ngOnInit() {
-  this.share.addButton('linkButton', {
-    type: 'linkButton',
+  this.share.addButton('myLinkButton', {
+    type: 'myLinkButton',
     text: 'My Portfolio Link',
     color: '#FF4040',
     icon: ['far', 'grin-stars'],
@@ -30,8 +30,8 @@ constructor(private share: ShareService) {
 }
 
 ngOnInit() {
-  this.share.addButton('functionButton', {
-    type: 'functionButton',
+  this.share.addButton('myFunctionButton', {
+    type: 'myFunctionButton',
     text: 'My Function Button',
     color: '#008080',
     icon: ['fas', 'grin-stars'],
@@ -39,6 +39,34 @@ ngOnInit() {
   });
 }
 ```
+
+### Displaying the buttons after defining them
+
+In case of using `<share-buttons>` component, they will be displayed out of the box.
+
+In case of using `<share-button>` component, pass the button key you used to define your custom button, like:
+
+```html
+<share-button
+  button="myFunctionButton"
+  showText="true"
+  theme="material-dark"
+></share-button>
+
+<share-button
+  button="myLinkButton"
+  showText="true"
+  theme="material-dark"
+></share-button>
+```
+
+In case of using `[shareButton]` directive, pass the button key you used to define your custom button, like:
+
+```html
+<button shareButton="myFunctionButton">My function button</button>
+<button shareButton="myLinkButton">My link button</button>
+```
+
 
 Here is an [example stackblitz](https://stackblitz.com/edit/ngx-sharebuttons-qija9z?file=src%2Fapp%2Fhome%2Fhome.component.ts)
 
