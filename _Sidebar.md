@@ -6,6 +6,6 @@
 - [Styling Guide](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Styling-Guide)
 - [Config API](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Config-API)
 - [Native Apps Compatibility](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Native-Apps-Compatibility)
-- [Meta tags inputs compatibility](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Meta-tags-inputs-compatibility)
-- [Add custom buttons](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Add-custom-buttons)
+- [Meta Tags Inputs Compatibility](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Meta-tags-inputs-compatibility)
+- [Add Custom Buttons](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Add-custom-buttons)
 
