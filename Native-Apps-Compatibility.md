@@ -1,6 +1,4 @@
 
-❌ No Support: Means it is tested but the share dialog opens in the mobile browser
-
 | Button            | 💻 Desktop        | 📱 iPhone          | 📱 Android          |
 | ----------------- | ----------------- | ------------------ | ------------------ |
 | Facebook          | ✔️ Support     | ❌ No Support      | ❌ No Support       |
@@ -22,6 +20,7 @@
 | Print             | ✔️ Support     | ✔️ Support      | ✔️ Support       |
 | Email             | ✔️ Support     | ✔️ Support      | ✔️ Support       |
 
+❌ No Support: Means the social network does not provide a sharer link for the device
 
  **Notes:**
 
