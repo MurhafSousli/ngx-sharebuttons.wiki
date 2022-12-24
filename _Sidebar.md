@@ -1,4 +1,4 @@
-- [Getting Started](https://github.com/MurhafSousli/ngx-sharebuttons/wiki)
+- [Home](https://github.com/MurhafSousli/ngx-sharebuttons/wiki)
 - [Share Button Directive](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Directive)
 - [Share Button Component](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Component)
 - [Share Buttons Component](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Buttons-Component)
