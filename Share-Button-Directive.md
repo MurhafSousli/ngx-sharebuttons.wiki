@@ -37,7 +37,7 @@ The most basic usage to create a share button is `shareButton={{buttonName}}` on
 <button shareButton="pinterest">Pin</button>
 ```
 
-> **NOTE:** If you don't set the `[url]` input of a share button, it will use the current page URL as the link to be shared.
+> **NOTE:** If you don't set the `[url]` input of a share button, it will use the current page URL as the sharing link.
 
 You can access the share button properties such as `icon` and `color` directly from the template
 
