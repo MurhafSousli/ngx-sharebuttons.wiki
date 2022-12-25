@@ -29,13 +29,19 @@ import { ShareModule } from 'ngx-sharebuttons';
 
 The most basic usage to create a share button is `shareButton={{buttonName}}` on a button
 
+**Example:**
+
 ```html
 <button shareButton="facebook">Share</button>
 <button shareButton="twitter">Tweet</button>
 <button shareButton="pinterest">Pin</button>
 ```
 
-To get the default icons and colors, you can get a reference to the share button directive and access its color directly from the template
+> **NOTE:** If you don't set the `[url]` input of a share button, it will use the current page URL as the link to be shared.
+
+You can access the share button properties such as `icon` and `color` directly from the template
+
+**Example:**
 
 ```html
 <button mat-fab shareButton="facebook" #fbBtn="shareButton"
