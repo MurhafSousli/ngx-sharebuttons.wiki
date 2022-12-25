@@ -35,9 +35,7 @@ The most basic usage to create a share button is `shareButton={{buttonName}}` on
 <button shareButton="pinterest">Pin</button>
 ```
 
-To get the default icons and colors, you can inject **ShareService** in your component and access the properties from the template
-
-Template:
+To get the default icons and colors, you can get a reference to the share button directive and access its color directly from the template
 
 ```html
 <button mat-fab shareButton="facebook" #fbBtn="shareButton"
