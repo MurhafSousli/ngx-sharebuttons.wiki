@@ -8,7 +8,7 @@
 | LinkedIn          | ✔️ Support     | ✔️ Support      | ✔️ Support       |
 | Whatsapp          | ✔️ Support     | ✔️ Support      | ✔️ Support       |
 | Telegram          | ✔️ Support     | ✔️ Support      | ✔️ Support       |
-| Messenger         | ❌ No Support  | ✔️ Support      | ✔️ Support       |
+| Messenger         | ✔️ Support     | ✔️ Support      | ✔️ Support       |
 | Viber             | ❌ No Support  | ✔️ Support      | ✔️ Support       |
 | VK                | ✔️ Support     | ❔ Not tested      | ❔ Not tested       |
 | Reddit            | ✔️ Support     | ❌ No Support      | ❔ Not tested       |
