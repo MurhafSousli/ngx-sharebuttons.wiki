@@ -1,6 +1,6 @@
 ### Overview
 
-`[shareButton]` is a directive that transforms an element into a share button.
+`<share-button>` is a component that adds a single share button..
 
 ### Installation
 
