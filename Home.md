@@ -14,6 +14,10 @@
 [![npm](https://img.shields.io/npm/dm/ngx-sharebuttons.svg)](https://www.npmjs.com/package/ngx-sharebuttons)
 [![LICENSE](https://img.shields.io/npm/l/express.svg?maxAge=2592000)](https://github.com/MurhafSousli/ngx-sharebuttons/blob/master/LICENSE)
 
+### 📚 [Get started](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/usage) 📚
+
+#### ⭐ If you like this project, please give it a star ⭐
+
 ## Packages
 
 - **ngx-sharebuttons** - Share button directive to convert any element to a share button.
@@ -41,21 +45,3 @@
 16. Line
 17. Copy link
 18. Print
-
-## Support
-
-Please give **NgxShareButtons** a :star: 
-
-[![npm](https://c5.patreon.com/external/logo/become_a_patron_button.png)](https://www.patreon.com/bePatron?u=5594898)
-
-## Issues
-
-If you identify any errors in this component, or have an idea for an improvement, please open an [issue](https://github.com/MurhafSousli/ngx-sharebuttons/issues). I am excited to see what the community thinks of this project, and I would love your input!
-
-## Author
-
- **Murhaf Sousli**
-
-- [github/murhafsousli](https://github.com/MurhafSousli)
-- [twitter/murhafsousli](https://twitter.com/MurhafSousli)
-
