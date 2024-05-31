@@ -4,7 +4,7 @@
 
 ### Installation
 
-Install the following packages
+Install the following packages:
 
 ```bash
 npm i ngx-sharebuttons @angular/cdk
