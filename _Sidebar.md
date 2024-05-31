@@ -12,6 +12,8 @@
 - [Add Custom Button](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Custom-Share-Button)
 - [Using Messenger on Desktop](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Using-Messenger-on-Desktop)
 
+***
+
 **Older version (v13)**
 
 - [Home](https://github.com/MurhafSousli/ngx-sharebuttons/wiki)
