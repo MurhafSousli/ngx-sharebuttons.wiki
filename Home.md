@@ -28,7 +28,7 @@
 ## Available buttons
 
 1. Facebook
-2. Twitter
+2. X (Twitter)
 3. LinkedIn
 4. Pinterest
 5. WhatsApp
