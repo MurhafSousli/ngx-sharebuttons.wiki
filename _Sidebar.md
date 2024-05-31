@@ -23,5 +23,5 @@
 - [Global Options](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Global-Options-(legacy))
 - [Native Apps Compatibility](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Native-Apps-Compatibility)
 - [Meta Tags Inputs Compatibility](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Meta-tags-inputs-compatibility)
-- [Add Custom Buttons](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Add-custom-buttons-(legacy))
+- [Custom Button](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Custom-buttons-(legacy))
 - [Using Messenger on Desktop](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Using-Messenger-on-Desktop)
