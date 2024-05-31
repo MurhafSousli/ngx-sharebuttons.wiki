@@ -29,7 +29,6 @@ const customConfig: ShareButtonsConfig = {
 | prop           | SHARE_BUTTONS | Contains the properties for all share buttons.                  |
 | include        | [ ]           | Include certain buttons. Button's order will be as you type it. |
 | exclude        | [ ]           | Exclude certain buttons.                                        |
-| ~~size~~       | ~~0~~         | ~~Buttons default size.~~ (removed in v9.0.0)                   |
 | theme          | null          | Button theme name.                                              |
 | windowWidth    | 500           | Share popup window width.                                       |
 | windowHeight   | 400           | Share popup window height.                                      |
