@@ -2,7 +2,7 @@
 
 Here are a list of the CSS variables you can use to change main styles:
 
-```
+```scss
 /** Single share button component */
 :root {
   --sb-icon-size: 1.2em;
