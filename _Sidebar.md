@@ -1,4 +1,4 @@
-**Beta version (v14) WIP**
+**Latest version (v14)**
 
 - [Home](https://github.com/MurhafSousli/ngx-sharebuttons/wiki)
 - [Share Button Directive](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Directive)
@@ -15,13 +15,13 @@
 **Older version (v13)**
 
 - [Home](https://github.com/MurhafSousli/ngx-sharebuttons/wiki)
-- [Share Button Directive](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Directive)
-- [Share Button Component](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Component)
-- [Share Buttons Component](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Buttons-Component)
-- [Icons Guide](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Icons-Guide)
+- [Share Button Directive](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Directive-(legacy))
+- [Share Button Component](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Component-(legacy))
+- [Share Buttons Component](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Buttons-Component-(legacy))
+- [Icons Guide](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Icons-Guide-(legacy))
 - [Styling Guide](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Styling-Guide)
-- [Config API](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Config-API)
+- [Global Options](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Global-Options-(legacy))
 - [Native Apps Compatibility](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Native-Apps-Compatibility)
 - [Meta Tags Inputs Compatibility](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Meta-tags-inputs-compatibility)
-- [Add Custom Buttons](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Add-custom-buttons)
+- [Add Custom Buttons](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Add-custom-buttons-(legacy))
 - [Using Messenger on Desktop](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Using-Messenger-on-Desktop)
