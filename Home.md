@@ -18,13 +18,6 @@
 
 #### ⭐ If you like this project, please give it a star ⭐
 
-## Packages
-
-- **ngx-sharebuttons** - Share button directive to convert any element to a share button.
-- **ngx-sharebuttons/button** - Share button component to add buttons individually.
-- **ngx-sharebuttons/buttons** - Share buttons component to add a collection of share buttons.
-- **ngx-sharebuttons/icons** - Simplifies import the share icons from FontAwesome.
-
 ## Available buttons
 
 1. Facebook
