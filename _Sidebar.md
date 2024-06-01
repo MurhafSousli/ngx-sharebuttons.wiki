@@ -16,7 +16,7 @@
 
 **Older version (v13)**
 
-- [Demo for v13](https://ngx-sharebuttons-v13.netlify.app/)
+- [Demo for v13](https://ngx-sharebuttons-v13.netlify.app/) - [Stackblitz for v13](https://stackblitz.com/edit/ngx-sharebuttons-v13)
 - [Share Button Directive](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Directive-(legacy))
 - [Share Button Component](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Component-(legacy))
 - [Share Buttons Component](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Buttons-Component-(legacy))
