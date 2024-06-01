@@ -13,7 +13,7 @@
 [![npm](https://img.shields.io/npm/dm/ngx-sharebuttons.svg)](https://www.npmjs.com/package/ngx-sharebuttons)
 [![LICENSE](https://img.shields.io/npm/l/express.svg?maxAge=2592000)](https://github.com/MurhafSousli/ngx-sharebuttons/blob/master/LICENSE)
 
-### 📚 [Get started](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/usage) 📚
+### 📚 To get started, navigate using the table of contents on the right side
 
 #### ⭐ If you like this project, please give it a star ⭐
 
