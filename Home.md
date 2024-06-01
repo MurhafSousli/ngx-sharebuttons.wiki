@@ -1,10 +1,9 @@
 <p align="center">
   <img height="200px" width="200px" style="text-align: center;" src="https://rawcdn.githack.com/MurhafSousli/ngx-sharebuttons/13279ed77c47fe9dd7b61e4dad3ded6d02488c2f/projects/ngx-sharebuttons-demo/src/assets/img/logo.svg">
   <h1 align="center">Angular Share Buttons</h1>
-  <p align="center"><img width="500px" src="https://user-images.githubusercontent.com/8130692/83341721-ed8f7100-a2e6-11ea-8eed-f1a6945487c0.png" alt="Capture" border="0"></p>
+  <p align="center"><img width="500px" src="https://github.com/MurhafSousli/ngx-sharebuttons/assets/8130692/28a47d3f-bb9f-4bf4-b035-802337ce3aa8" alt="Capture" border="0"></p>
 </p>
 
-> For the latest beta version, use `npm i ngx-sharebuttons@beta` - here is the documentation https://ngx-sharebuttons-next.netlify.app/ and [Stackblitz Demo](https://stackblitz.com/edit/ngx-sharebuttons-v14)
 
 [![Demo](https://img.shields.io/badge/demo-online-ed1c46.svg)](https://ngx-sharebuttons.netlify.app/)
 [![npm](https://img.shields.io/badge/stackblitz-online-orange.svg)](https://stackblitz.com/edit/ngx-sharebuttons)
