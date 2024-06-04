@@ -9,7 +9,7 @@ Use `<share-buttons>` to add a collection of share buttons.
 **NPM**
 
 ```bash
-npm i ngx-sharebuttons @angular/cdk
+npm i ngx-sharebuttons@13 @angular/cdk
 npm i @fortawesome/fontawesome-svg-core @fortawesome/angular-fontawesome @fortawesome/free-solid-svg-icons @fortawesome/free-brands-svg-icons
 ```
 
