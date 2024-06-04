@@ -1,4 +1,4 @@
-**Latest version (v14)**
+**Latest version (v15)**
 
 - [Home](https://github.com/MurhafSousli/ngx-sharebuttons/wiki)
 - [Share Button Directive](https://github.com/MurhafSousli/ngx-sharebuttons/wiki/Share-Button-Directive)
