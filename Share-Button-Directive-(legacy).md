@@ -10,7 +10,7 @@ Convert any element to a share button using `[shareButton]` directive.
 **NPM**
 
 ```bash
-npm i ngx-sharebuttons @angular/cdk
+npm i ngx-sharebuttons@13 @angular/cdk
 ```
 
 ### Usage
