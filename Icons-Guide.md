@@ -6,7 +6,7 @@ If you want to use another icon library, consider using `[shareButton]` directiv
 
 ### Usage
 
-You can use the function `withIcons` inside `provideShareButtonsOptions` to import all share buttons icons.
+You can use the function `shareIcons()` inside `provideShareButtonsOptions` to import all share buttons icons.
 
 ```ts
 import { ApplicationConfig } from '@angular/core';
@@ -16,7 +16,7 @@ import { withIcons } from 'ngx-sharebuttons/icons';
 export const appConfig: ApplicationConfig = {
   providers: [
     provideShareButtonsOptions(
-      withIcons()
+      shareIcons()
     )
   ]
 };
