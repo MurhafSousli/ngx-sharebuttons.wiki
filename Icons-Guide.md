@@ -11,7 +11,7 @@ You can use the function `shareIcons()` inside `provideShareButtonsOptions` to i
 ```ts
 import { ApplicationConfig } from '@angular/core';
 import { provideShareButtonsOptions } from 'ngx-sharebuttons';
-import { withIcons } from 'ngx-sharebuttons/icons';
+import { shareIcons } from 'ngx-sharebuttons/icons';
 
 export const appConfig: ApplicationConfig = {
   providers: [
@@ -21,6 +21,8 @@ export const appConfig: ApplicationConfig = {
   ]
 };
 ```
+
+ > NOTE: If you are using ngx-scrollbar v14, use the function `withIcons()` instead of `shareIcons()`.
 
 ### Custom FA icons
 
