@@ -19,9 +19,9 @@ Import one of the share buttons themes in the global styles:
 @import 'ngx-sharebuttons/themes/default';
 ```
 
- > The default theme is optional, you can replace it with other theme or create your own theme from scratch, see the [Styling Guide](http://localhost:4200/#/styling-guide)
+ > The default theme is optional, you can replace it with other theme or create your own theme from scratch, see the [Styling Guide](https://ngx-sharebuttons.netlify.app/#/styling-guide)
 
- > To import all **FontAwesome** share icons, see the [Icons Guide](http://localhost:4200/#/icons)
+ > To import all **FontAwesome** share icons, see the [Icons Guide](https://ngx-sharebuttons.netlify.app/#/icons)
 
 
 ### Usage
