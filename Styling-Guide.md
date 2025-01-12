@@ -27,6 +27,7 @@ Here are a list of the CSS variables you can use to change main styles:
   --sb-line-height: 2.571em;
   --sb-text-shadow: initial;
   --sb-overflow: initial;
+  --sb-expand-button-color: #FF6651;
 }
 ```
 
