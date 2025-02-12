@@ -16,7 +16,7 @@ npm i @fortawesome/fontawesome-svg-core @fortawesome/angular-fontawesome @fortaw
 Import one of the share buttons themes in the global styles:
 
 ```css
-@import 'ngx-sharebuttons/themes/default';
+@use 'ngx-sharebuttons/themes/default';
 ```
 
  > The default theme is optional, you can replace it with other theme or create your own theme from scratch, see the [Styling Guide](http://localhost:4200/#/styling-guide)
